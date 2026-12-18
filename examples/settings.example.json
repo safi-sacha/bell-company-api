@@ -1,0 +1,244 @@
+{
+  "schemaVersion": 1,
+  "template": "bell",
+  "accent": "#055E54",
+  "font": "default",
+  "corners": "default",
+  "spacing": "default",
+  "pageBg": "default",
+  "pageBgColor": null,
+  "cardStyle": "default",
+  "header": {
+    "style": "template",
+    "cover": "https://cdn.bell.careers/company-pages/sacha/7f3c2a9e.jpg",
+    "overlay": 60,
+    "logoSize": "m",
+    "logoShape": "rounded",
+    "pattern": "none",
+    "layout": "hero",
+    "align": "left",
+    "surface": "white",
+    "textTone": "auto",
+    "coverType": "image",
+    "coverColor": null,
+    "coverColor2": null,
+    "video": null,
+    "coverHeight": 420,
+    "coverDim": 20,
+    "focal": 50,
+    "showLogo": true,
+    "logoFrame": true,
+    "showBadge": true,
+    "nameSize": "m",
+    "showTagline": true,
+    "meta": {
+      "category": true,
+      "location": true,
+      "type": true
+    },
+    "stats": {
+      "employees": true,
+      "followers": true
+    },
+    "showSocials": false,
+    "showFollow": true,
+    "showJobsButton": true,
+    "buttons": [
+      {
+        "id": "b_k2x9",
+        "label": "Our story",
+        "url": "https://sacha.example.com/about",
+        "style": "outline"
+      }
+    ],
+    "announce": false,
+    "announceStyle": "brand",
+    "announceLink": "",
+    "tabs": true,
+    "tabsStyle": "underline",
+    "tabsAlign": "left",
+    "tabsSticky": true
+  },
+  "sections": {
+    "about": true,
+    "stats": true,
+    "details": true,
+    "gallery": false,
+    "perks": false,
+    "jobs": false,
+    "offices": true,
+    "socials": false,
+    "people": true,
+    "join": true,
+    "videos": false,
+    "values": false,
+    "jobsApp": false,
+    "updatesApp": false
+  },
+  "blocks": {
+    "c_mt1mqct": {
+      "type": "cta",
+      "data": {
+        "heading": "We're growing!",
+        "body": "SACHA Engineering is hiring across teams this quarter. Come build with us.",
+        "button": "Explore roles",
+        "link": "#jobs"
+      }
+    },
+    "c_q81ff2": {
+      "type": "faq",
+      "data": {
+        "heading": "Questions candidates ask",
+        "items": [
+          {
+            "q": "What does the hiring process look like?",
+            "a": "A short intro call, a skills conversation with the team, and a final chat with a lead."
+          }
+        ]
+      }
+    }
+  },
+  "styles": {
+    "c_mt1mqct": {
+      "background": "brand",
+      "variant": "banner"
+    },
+    "c_q81ff2": {
+      "variant": "accordion",
+      "visibility": "desktop"
+    }
+  },
+  "layout": {
+    "bell": {
+      "rows": [
+        {
+          "id": "r_top",
+          "cols": [
+            "z_top"
+          ]
+        },
+        {
+          "id": "r_main",
+          "cols": [
+            "main",
+            "side"
+          ],
+          "split": [
+            1.66,
+            1
+          ]
+        }
+      ],
+      "zones": {
+        "z_top": [
+          "about"
+        ],
+        "main": [
+          "stats",
+          "details",
+          "gallery",
+          "values",
+          "jobs",
+          "videos",
+          "c_mt1mqct",
+          "c_q81ff2"
+        ],
+        "side": [
+          "people",
+          "offices",
+          "join",
+          "perks",
+          "socials"
+        ]
+      },
+      "widths": {
+        "c_q81ff2": 6
+      }
+    }
+  },
+  "photoOrder": [],
+  "text": {
+    "tab_life": "Life at SACHA"
+  },
+  "values": [
+    {
+      "title": "Customer Centric",
+      "body": "We prioritize our clients and candidates in every decision we make."
+    },
+    {
+      "title": "Innovation Focused",
+      "body": "Constantly pushing the boundaries of what's possible in recruitment."
+    },
+    {
+      "title": "Better Together",
+      "body": "Diversity and collaboration are the fuels for our shared success."
+    },
+    {
+      "title": "Act with Speed",
+      "body": "We value efficient communication and rapid iterations."
+    }
+  ],
+  "hiddenTabs": [],
+  "pages": {
+    "jobs": {
+      "sections": {
+        "about": false,
+        "stats": false,
+        "details": false,
+        "gallery": false,
+        "perks": false,
+        "jobs": false,
+        "offices": false,
+        "socials": false,
+        "people": false,
+        "join": false,
+        "videos": false,
+        "values": false,
+        "jobsApp": true,
+        "updatesApp": false
+      },
+      "styles": {},
+      "blocks": {}
+    },
+    "life": {
+      "sections": {
+        "about": false,
+        "stats": false,
+        "details": false,
+        "gallery": true,
+        "perks": true,
+        "jobs": false,
+        "offices": false,
+        "socials": false,
+        "people": false,
+        "join": false,
+        "videos": true,
+        "values": true,
+        "jobsApp": false,
+        "updatesApp": false
+      },
+      "styles": {},
+      "blocks": {}
+    },
+    "updates": {
+      "sections": {
+        "about": false,
+        "stats": false,
+        "details": false,
+        "gallery": false,
+        "perks": false,
+        "jobs": false,
+        "offices": false,
+        "socials": false,
+        "people": false,
+        "join": false,
+        "videos": false,
+        "values": false,
+        "jobsApp": false,
+        "updatesApp": true
+      },
+      "styles": {},
+      "blocks": {}
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "company-page-api",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Local stand-in for the company page API (draft, publish, revisions, images). See API.md.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": { "node": ">=20" }
+}
