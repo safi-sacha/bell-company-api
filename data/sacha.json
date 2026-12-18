@@ -1,0 +1,4417 @@
+{
+  "slug": "sacha",
+  "version": 203,
+  "draft": {
+    "template": "bell",
+    "accent": "#055E54",
+    "font": "default",
+    "corners": "default",
+    "spacing": "default",
+    "header": {
+      "style": "template",
+      "cover": null,
+      "overlay": 60,
+      "logoSize": "m",
+      "logoShape": "rounded",
+      "pattern": "none",
+      "layout": "classic",
+      "align": "left",
+      "surface": "white",
+      "textTone": "auto",
+      "coverType": "image",
+      "coverColor": null,
+      "coverColor2": null,
+      "video": null,
+      "coverHeight": 120,
+      "coverDim": 0,
+      "focal": 50,
+      "showLogo": true,
+      "logoFrame": true,
+      "showBadge": true,
+      "nameSize": "m",
+      "showTagline": true,
+      "meta": {
+        "category": true,
+        "location": true,
+        "type": true
+      },
+      "stats": {
+        "employees": true,
+        "followers": true
+      },
+      "showSocials": false,
+      "showFollow": true,
+      "showJobsButton": true,
+      "buttons": [],
+      "announce": false,
+      "announceStyle": "brand",
+      "announceLink": "",
+      "tabs": true,
+      "tabsStyle": "underline",
+      "tabsAlign": "left",
+      "tabsSticky": true
+    },
+    "sections": {
+      "about": true,
+      "stats": true,
+      "details": true,
+      "gallery": false,
+      "perks": false,
+      "jobs": false,
+      "offices": true,
+      "socials": false,
+      "people": true,
+      "join": true,
+      "videos": false,
+      "values": false,
+      "jobsApp": false,
+      "updatesApp": false
+    },
+    "blocks": {
+      "c_dxxqlbh": {
+        "type": "video",
+        "data": {
+          "heading": "Life at bell.careers",
+          "url": "https://www.youtube.com/watch?v=0teU93nNMTk",
+          "caption": "this is it here i stand i am the light of the world i feel grand"
+        }
+      }
+    },
+    "styles": {
+      "c_dxxqlbh": {
+        "background": "white"
+      }
+    },
+    "layout": {
+      "bell": {
+        "zones": {
+          "main": [
+            "about",
+            "stats",
+            "details",
+            "gallery",
+            "values",
+            "jobs",
+            "videos"
+          ],
+          "side": [
+            "people",
+            "offices",
+            "join",
+            "perks",
+            "socials",
+            "c_dxxqlbh"
+          ]
+        }
+      },
+      "bell-jobs": {
+        "widths": {}
+      }
+    },
+    "photoOrder": [],
+    "text": {},
+    "schemaVersion": 1,
+    "values": [
+      {
+        "title": "Customer Centric",
+        "body": "We prioritize our clients and candidates in every decision we make."
+      },
+      {
+        "title": "Act266+++",
+        "body": "We value efficient communication and rapid iterations."
+      },
+      {
+        "title": "New value",
+        "body": "What it means for how7 you work.8858"
+      },
+      {
+        "title": "New +56565",
+        "body": "What it means98798789 for how you work."
+      }
+    ],
+    "hiddenTabs": [],
+    "pageBg": "default",
+    "pageBgColor": null,
+    "cardStyle": "default",
+    "pages": {
+      "jobs": {
+        "sections": {
+          "about": false,
+          "stats": false,
+          "details": false,
+          "gallery": false,
+          "perks": false,
+          "jobs": false,
+          "offices": false,
+          "socials": false,
+          "people": false,
+          "join": false,
+          "videos": false,
+          "values": false,
+          "jobsApp": true,
+          "updatesApp": false
+        },
+        "styles": {
+          "jobsApp": {
+            "visibility": "mobile"
+          }
+        },
+        "blocks": {}
+      },
+      "life": {
+        "sections": {
+          "about": false,
+          "stats": false,
+          "details": false,
+          "gallery": true,
+          "perks": true,
+          "jobs": false,
+          "offices": false,
+          "socials": false,
+          "people": false,
+          "join": false,
+          "videos": true,
+          "values": true,
+          "jobsApp": false,
+          "updatesApp": false
+        },
+        "styles": {},
+        "blocks": {}
+      },
+      "updates": {
+        "sections": {
+          "about": false,
+          "stats": false,
+          "details": false,
+          "gallery": false,
+          "perks": false,
+          "jobs": false,
+          "offices": false,
+          "socials": false,
+          "people": false,
+          "join": false,
+          "videos": false,
+          "values": false,
+          "jobsApp": false,
+          "updatesApp": true
+        },
+        "styles": {},
+        "blocks": {}
+      }
+    },
+    "crops": {
+      "cover": {
+        "src": "https://cdndev.bell.careers/images/Media_9.jpeg?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=bell-storage-dev%40warm-mediator-461307-r0.iam.gserviceaccount.com%2F20261217%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20261217T063818Z&X-Goog-Expires=21600&X-Goog-SignedHeaders=host&X-Goog-Signature=58b10165e19adf2871b6bf5c17a8599ac4dd48ad29e63e0f23dd0d1881dd58dde9f43616284a9cf29a721d8d5ce6fee1b2e38c3d2606ec0e713c4c4dd3f64409619f5deb74336865d9e792f18b0471411ed08ac028e228ca8f3c3857c840a1dc04e82ae3a605e98ba9ac207848cfa5740eeee5c49d0c7a948e4a354cb77dfec6dbfa103c466e15d8edcd5624c795b1f4fe0f87688aba4575b04b8325093bd71507ed94dfa0f8115f006ae65d38597f66c76e3694cc868e87da304bde69ce6458b44a8b86d0e0563fbf2e117b22fbe4aa6a574c81295f0175c094f26ee8cacffd80a572d377bd136b0fe671c9126f7a8df0701c07a2d892d0c95ca2902fdbccb0",
+        "x": 50,
+        "y": 38.7,
+        "zoom": 1
+      }
+    }
+  },
+  "draft_updated_at": "2026-12-17T12:00:05.804Z",
+  "draft_updated_by": "local admin",
+  "published": {
+    "template": "bell",
+    "accent": "#055E54",
+    "font": "default",
+    "corners": "default",
+    "spacing": "default",
+    "header": {
+      "style": "template",
+      "cover": null,
+      "overlay": 60,
+      "logoSize": "m",
+      "logoShape": "rounded",
+      "pattern": "none",
+      "layout": "classic",
+      "align": "left",
+      "surface": "white",
+      "textTone": "auto",
+      "coverType": "image",
+      "coverColor": null,
+      "coverColor2": null,
+      "video": null,
+      "coverHeight": 120,
+      "coverDim": 0,
+      "focal": 50,
+      "showLogo": true,
+      "logoFrame": true,
+      "showBadge": true,
+      "nameSize": "m",
+      "showTagline": true,
+      "meta": {
+        "category": true,
+        "location": true,
+        "type": true
+      },
+      "stats": {
+        "employees": true,
+        "followers": true
+      },
+      "showSocials": false,
+      "showFollow": true,
+      "showJobsButton": true,
+      "buttons": [],
+      "announce": false,
+      "announceStyle": "brand",
+      "announceLink": "",
+      "tabs": true,
+      "tabsStyle": "underline",
+      "tabsAlign": "left",
+      "tabsSticky": true
+    },
+    "sections": {
+      "about": true,
+      "stats": true,
+      "details": true,
+      "gallery": false,
+      "perks": false,
+      "jobs": false,
+      "offices": true,
+      "socials": false,
+      "people": true,
+      "join": true,
+      "videos": false,
+      "values": false,
+      "jobsApp": false,
+      "updatesApp": false
+    },
+    "blocks": {},
+    "styles": {},
+    "layout": {},
+    "photoOrder": [],
+    "text": {},
+    "schemaVersion": 1,
+    "values": [
+      {
+        "title": "Customer Centric",
+        "body": "We prioritize our clients and candidates in every decision we make."
+      },
+      {
+        "title": "Act with Speed",
+        "body": "We value efficient communication and rapid iterations."
+      },
+      {
+        "title": "New value",
+        "body": "What it means for how7 you work.8858"
+      },
+      {
+        "title": "New +56565",
+        "body": "What it means98798789 for how you work."
+      }
+    ],
+    "hiddenTabs": [],
+    "pageBg": "default",
+    "pageBgColor": null,
+    "cardStyle": "default",
+    "pages": {
+      "jobs": {
+        "sections": {
+          "about": false,
+          "stats": false,
+          "details": false,
+          "gallery": false,
+          "perks": false,
+          "jobs": false,
+          "offices": false,
+          "socials": false,
+          "people": false,
+          "join": false,
+          "videos": false,
+          "values": false,
+          "jobsApp": true,
+          "updatesApp": false
+        },
+        "styles": {},
+        "blocks": {}
+      },
+      "life": {
+        "sections": {
+          "about": false,
+          "stats": false,
+          "details": false,
+          "gallery": true,
+          "perks": true,
+          "jobs": false,
+          "offices": false,
+          "socials": false,
+          "people": false,
+          "join": false,
+          "videos": true,
+          "values": true,
+          "jobsApp": false,
+          "updatesApp": false
+        },
+        "styles": {},
+        "blocks": {}
+      },
+      "updates": {
+        "sections": {
+          "about": false,
+          "stats": false,
+          "details": false,
+          "gallery": false,
+          "perks": false,
+          "jobs": false,
+          "offices": false,
+          "socials": false,
+          "people": false,
+          "join": false,
+          "videos": false,
+          "values": false,
+          "jobsApp": false,
+          "updatesApp": true
+        },
+        "styles": {},
+        "blocks": {}
+      }
+    },
+    "crops": {
+      "cover": {
+        "src": "https://cdndev.bell.careers/images/Media_9.jpeg?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=bell-storage-dev%40warm-mediator-461307-r0.iam.gserviceaccount.com%2F20261217%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20261217T063818Z&X-Goog-Expires=21600&X-Goog-SignedHeaders=host&X-Goog-Signature=58b10165e19adf2871b6bf5c17a8599ac4dd48ad29e63e0f23dd0d1881dd58dde9f43616284a9cf29a721d8d5ce6fee1b2e38c3d2606ec0e713c4c4dd3f64409619f5deb74336865d9e792f18b0471411ed08ac028e228ca8f3c3857c840a1dc04e82ae3a605e98ba9ac207848cfa5740eeee5c49d0c7a948e4a354cb77dfec6dbfa103c466e15d8edcd5624c795b1f4fe0f87688aba4575b04b8325093bd71507ed94dfa0f8115f006ae65d38597f66c76e3694cc868e87da304bde69ce6458b44a8b86d0e0563fbf2e117b22fbe4aa6a574c81295f0175c094f26ee8cacffd80a572d377bd136b0fe671c9126f7a8df0701c07a2d892d0c95ca2902fdbccb0",
+        "x": 50,
+        "y": 38.7,
+        "zoom": 1
+      }
+    }
+  },
+  "published_at": "2026-12-17T10:22:33.255Z",
+  "published_by": "local admin",
+  "revisions": [
+    {
+      "id": "facb3899-323a-4b99-8908-dcd0b915ec23",
+      "settings": {
+        "template": "bell",
+        "accent": "#055E54",
+        "font": "default",
+        "corners": "default",
+        "spacing": "default",
+        "header": {
+          "style": "template",
+          "cover": null,
+          "overlay": 60,
+          "logoSize": "m",
+          "logoShape": "rounded",
+          "pattern": "none",
+          "layout": "classic",
+          "align": "left",
+          "surface": "white",
+          "textTone": "auto",
+          "coverType": "image",
+          "coverColor": null,
+          "coverColor2": null,
+          "video": null,
+          "coverHeight": 120,
+          "coverDim": 0,
+          "focal": 50,
+          "showLogo": true,
+          "logoFrame": true,
+          "showBadge": true,
+          "nameSize": "m",
+          "showTagline": true,
+          "meta": {
+            "category": true,
+            "location": true,
+            "type": true
+          },
+          "stats": {
+            "employees": true,
+            "followers": true
+          },
+          "showSocials": false,
+          "showFollow": true,
+          "showJobsButton": true,
+          "buttons": [],
+          "announce": false,
+          "announceStyle": "brand",
+          "announceLink": "",
+          "tabs": true,
+          "tabsStyle": "underline",
+          "tabsAlign": "left",
+          "tabsSticky": true
+        },
+        "sections": {
+          "about": true,
+          "stats": true,
+          "details": true,
+          "gallery": false,
+          "perks": false,
+          "jobs": false,
+          "offices": true,
+          "socials": false,
+          "people": true,
+          "join": true,
+          "videos": false,
+          "values": false,
+          "jobsApp": false,
+          "updatesApp": false
+        },
+        "blocks": {},
+        "styles": {},
+        "layout": {},
+        "photoOrder": [],
+        "text": {},
+        "schemaVersion": 1,
+        "values": [
+          {
+            "title": "Customer Centric",
+            "body": "We prioritize our clients and candidates in every decision we make."
+          },
+          {
+            "title": "Act with Speed",
+            "body": "We value efficient communication and rapid iterations."
+          },
+          {
+            "title": "New value",
+            "body": "What it means for how7 you work.8858"
+          },
+          {
+            "title": "New +56565",
+            "body": "What it means98798789 for how you work."
+          }
+        ],
+        "hiddenTabs": [],
+        "pageBg": "default",
+        "pageBgColor": null,
+        "cardStyle": "default",
+        "pages": {
+          "jobs": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": false,
+              "perks": false,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": false,
+              "values": false,
+              "jobsApp": true,
+              "updatesApp": false
+            },
+            "styles": {},
+            "blocks": {}
+          },
+          "life": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": true,
+              "perks": true,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": true,
+              "values": true,
+              "jobsApp": false,
+              "updatesApp": false
+            },
+            "styles": {},
+            "blocks": {}
+          },
+          "updates": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": false,
+              "perks": false,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": false,
+              "values": false,
+              "jobsApp": false,
+              "updatesApp": true
+            },
+            "styles": {},
+            "blocks": {}
+          }
+        },
+        "crops": {
+          "cover": {
+            "src": "https://cdndev.bell.careers/images/Media_9.jpeg?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=bell-storage-dev%40warm-mediator-461307-r0.iam.gserviceaccount.com%2F20261217%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20261217T063818Z&X-Goog-Expires=21600&X-Goog-SignedHeaders=host&X-Goog-Signature=58b10165e19adf2871b6bf5c17a8599ac4dd48ad29e63e0f23dd0d1881dd58dde9f43616284a9cf29a721d8d5ce6fee1b2e38c3d2606ec0e713c4c4dd3f64409619f5deb74336865d9e792f18b0471411ed08ac028e228ca8f3c3857c840a1dc04e82ae3a605e98ba9ac207848cfa5740eeee5c49d0c7a948e4a354cb77dfec6dbfa103c466e15d8edcd5624c795b1f4fe0f87688aba4575b04b8325093bd71507ed94dfa0f8115f006ae65d38597f66c76e3694cc868e87da304bde69ce6458b44a8b86d0e0563fbf2e117b22fbe4aa6a574c81295f0175c094f26ee8cacffd80a572d377bd136b0fe671c9126f7a8df0701c07a2d892d0c95ca2902fdbccb0",
+            "x": 50,
+            "y": 38.7,
+            "zoom": 1
+          }
+        }
+      },
+      "published_at": "2026-12-17T10:22:33.255Z",
+      "published_by": "local admin"
+    },
+    {
+      "id": "e5034861-edc0-4aea-88f4-3bbc559f348c",
+      "settings": {
+        "template": "bell",
+        "accent": "#055E54",
+        "font": "default",
+        "corners": "default",
+        "spacing": "default",
+        "header": {
+          "style": "template",
+          "cover": null,
+          "overlay": 60,
+          "logoSize": "m",
+          "logoShape": "rounded",
+          "pattern": "none",
+          "layout": "hero",
+          "align": "left",
+          "surface": "white",
+          "textTone": "auto",
+          "coverType": "image",
+          "coverColor": null,
+          "coverColor2": null,
+          "video": null,
+          "coverHeight": 420,
+          "coverDim": 20,
+          "focal": 50,
+          "showLogo": true,
+          "logoFrame": true,
+          "showBadge": true,
+          "nameSize": "m",
+          "showTagline": true,
+          "meta": {
+            "category": true,
+            "location": true,
+            "type": true
+          },
+          "stats": {
+            "employees": true,
+            "followers": true
+          },
+          "showSocials": false,
+          "showFollow": true,
+          "showJobsButton": true,
+          "buttons": [],
+          "announce": false,
+          "announceStyle": "brand",
+          "announceLink": "",
+          "tabs": true,
+          "tabsStyle": "underline",
+          "tabsAlign": "left",
+          "tabsSticky": true
+        },
+        "sections": {
+          "about": true,
+          "stats": true,
+          "details": true,
+          "gallery": false,
+          "perks": false,
+          "jobs": false,
+          "offices": true,
+          "socials": false,
+          "people": true,
+          "join": true,
+          "videos": false,
+          "values": false,
+          "jobsApp": false,
+          "updatesApp": false
+        },
+        "blocks": {
+          "c_mt1mqct": {
+            "type": "cta",
+            "data": {
+              "heading": "We're growing!",
+              "body": "SACHA Engineering is hiring across teams this quarter. Come build with us.",
+              "button": "Explore roles",
+              "link": "#jobs"
+            }
+          }
+        },
+        "styles": {
+          "c_mt1mqct": {
+            "background": "brand",
+            "variant": "banner"
+          }
+        },
+        "layout": {
+          "bell": {
+            "zones": {
+              "main": [
+                "about",
+                "stats",
+                "details",
+                "gallery",
+                "values",
+                "jobs",
+                "videos",
+                "c_mt1mqct"
+              ],
+              "side": [
+                "people",
+                "offices",
+                "join",
+                "perks",
+                "socials"
+              ]
+            }
+          }
+        },
+        "photoOrder": [],
+        "text": {},
+        "schemaVersion": 1,
+        "values": [
+          {
+            "title": "Customer Centric",
+            "body": "We prioritize our clients and candidates in every decision we make."
+          },
+          {
+            "title": "Innovation Focused",
+            "body": "Constantly pushing the boundaries of what's possible in recruitment."
+          },
+          {
+            "title": "Better Together",
+            "body": "Diversity and collaboration are the fuels for our shared success."
+          },
+          {
+            "title": "Act with Speed",
+            "body": "We value efficient communication and rapid iterations."
+          }
+        ],
+        "hiddenTabs": [],
+        "pageBg": "default",
+        "pageBgColor": null,
+        "cardStyle": "default",
+        "pages": {
+          "jobs": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": false,
+              "perks": false,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": false,
+              "values": false,
+              "jobsApp": true,
+              "updatesApp": false
+            },
+            "styles": {},
+            "blocks": {}
+          },
+          "life": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": true,
+              "perks": true,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": true,
+              "values": true,
+              "jobsApp": false,
+              "updatesApp": false
+            },
+            "styles": {},
+            "blocks": {}
+          },
+          "updates": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": false,
+              "perks": false,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": false,
+              "values": false,
+              "jobsApp": false,
+              "updatesApp": true
+            },
+            "styles": {},
+            "blocks": {}
+          }
+        },
+        "crops": {
+          "cover": {
+            "src": "https://cdndev.bell.careers/images/Media_9.jpeg?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=bell-storage-dev%40warm-mediator-461307-r0.iam.gserviceaccount.com%2F20261217%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20261217T063818Z&X-Goog-Expires=21600&X-Goog-SignedHeaders=host&X-Goog-Signature=58b10165e19adf2871b6bf5c17a8599ac4dd48ad29e63e0f23dd0d1881dd58dde9f43616284a9cf29a721d8d5ce6fee1b2e38c3d2606ec0e713c4c4dd3f64409619f5deb74336865d9e792f18b0471411ed08ac028e228ca8f3c3857c840a1dc04e82ae3a605e98ba9ac207848cfa5740eeee5c49d0c7a948e4a354cb77dfec6dbfa103c466e15d8edcd5624c795b1f4fe0f87688aba4575b04b8325093bd71507ed94dfa0f8115f006ae65d38597f66c76e3694cc868e87da304bde69ce6458b44a8b86d0e0563fbf2e117b22fbe4aa6a574c81295f0175c094f26ee8cacffd80a572d377bd136b0fe671c9126f7a8df0701c07a2d892d0c95ca2902fdbccb0",
+            "x": 50,
+            "y": 38.7,
+            "zoom": 1
+          }
+        }
+      },
+      "published_at": "2026-12-17T10:21:19.165Z",
+      "published_by": "local admin"
+    },
+    {
+      "id": "099d5dfb-0bbd-4c14-8de6-eb444e478ae5",
+      "settings": {
+        "template": "bell",
+        "accent": "#055E54",
+        "font": "default",
+        "corners": "default",
+        "spacing": "default",
+        "header": {
+          "style": "template",
+          "cover": null,
+          "overlay": 60,
+          "logoSize": "m",
+          "logoShape": "rounded",
+          "pattern": "none",
+          "layout": "classic",
+          "align": "left",
+          "surface": "white",
+          "textTone": "auto",
+          "coverType": "image",
+          "coverColor": null,
+          "coverColor2": null,
+          "video": null,
+          "coverHeight": 120,
+          "coverDim": 20,
+          "focal": 50,
+          "showLogo": true,
+          "logoFrame": true,
+          "showBadge": true,
+          "nameSize": "m",
+          "showTagline": true,
+          "meta": {
+            "category": true,
+            "location": true,
+            "type": true
+          },
+          "stats": {
+            "employees": true,
+            "followers": true
+          },
+          "showSocials": false,
+          "showFollow": true,
+          "showJobsButton": true,
+          "buttons": [],
+          "announce": false,
+          "announceStyle": "brand",
+          "announceLink": "",
+          "tabs": true,
+          "tabsStyle": "underline",
+          "tabsAlign": "left",
+          "tabsSticky": true
+        },
+        "sections": {
+          "about": true,
+          "stats": true,
+          "details": true,
+          "gallery": false,
+          "perks": false,
+          "jobs": false,
+          "offices": true,
+          "socials": false,
+          "people": true,
+          "join": true,
+          "videos": false,
+          "values": false,
+          "jobsApp": false,
+          "updatesApp": false
+        },
+        "blocks": {
+          "c_mt1mqct": {
+            "type": "cta",
+            "data": {
+              "heading": "We're growing!",
+              "body": "SACHA Engineering is hiring across teams this quarter. Come build with us.",
+              "button": "Explore roles",
+              "link": "#jobs"
+            }
+          }
+        },
+        "styles": {
+          "c_mt1mqct": {
+            "background": "brand",
+            "variant": "banner"
+          }
+        },
+        "layout": {
+          "bell": {
+            "rows": [
+              {
+                "id": "r_6fu9xta",
+                "cols": [
+                  "z_c7d39jb"
+                ]
+              },
+              {
+                "id": "r_main",
+                "cols": [
+                  "main",
+                  "side"
+                ],
+                "split": [
+                  1.66,
+                  1
+                ]
+              }
+            ],
+            "zones": {
+              "z_c7d39jb": [
+                "about"
+              ],
+              "main": [
+                "stats",
+                "details",
+                "gallery",
+                "values",
+                "jobs",
+                "videos",
+                "c_mt1mqct"
+              ],
+              "side": [
+                "people",
+                "offices",
+                "join",
+                "perks",
+                "socials"
+              ]
+            }
+          }
+        },
+        "photoOrder": [],
+        "text": {},
+        "schemaVersion": 1,
+        "values": [
+          {
+            "title": "Customer Centric",
+            "body": "We prioritize our clients and candidates in every decision we make."
+          },
+          {
+            "title": "Innovation Focused",
+            "body": "Constantly pushing the boundaries of what's possible in recruitment."
+          },
+          {
+            "title": "Better Together",
+            "body": "Diversity and collaboration are the fuels for our shared success."
+          },
+          {
+            "title": "Act with Speed",
+            "body": "We value efficient communication and rapid iterations."
+          }
+        ],
+        "hiddenTabs": [],
+        "pageBg": "default",
+        "pageBgColor": null,
+        "cardStyle": "default",
+        "pages": {
+          "jobs": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": false,
+              "perks": false,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": false,
+              "values": false,
+              "jobsApp": true,
+              "updatesApp": false
+            },
+            "styles": {},
+            "blocks": {}
+          },
+          "life": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": true,
+              "perks": true,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": true,
+              "values": true,
+              "jobsApp": false,
+              "updatesApp": false
+            },
+            "styles": {},
+            "blocks": {}
+          },
+          "updates": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": false,
+              "perks": false,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": false,
+              "values": false,
+              "jobsApp": false,
+              "updatesApp": true
+            },
+            "styles": {},
+            "blocks": {}
+          }
+        },
+        "crops": {
+          "cover": {
+            "src": "https://cdndev.bell.careers/images/Media_9.jpeg?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=bell-storage-dev%40warm-mediator-461307-r0.iam.gserviceaccount.com%2F20261217%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20261217T063818Z&X-Goog-Expires=21600&X-Goog-SignedHeaders=host&X-Goog-Signature=58b10165e19adf2871b6bf5c17a8599ac4dd48ad29e63e0f23dd0d1881dd58dde9f43616284a9cf29a721d8d5ce6fee1b2e38c3d2606ec0e713c4c4dd3f64409619f5deb74336865d9e792f18b0471411ed08ac028e228ca8f3c3857c840a1dc04e82ae3a605e98ba9ac207848cfa5740eeee5c49d0c7a948e4a354cb77dfec6dbfa103c466e15d8edcd5624c795b1f4fe0f87688aba4575b04b8325093bd71507ed94dfa0f8115f006ae65d38597f66c76e3694cc868e87da304bde69ce6458b44a8b86d0e0563fbf2e117b22fbe4aa6a574c81295f0175c094f26ee8cacffd80a572d377bd136b0fe671c9126f7a8df0701c07a2d892d0c95ca2902fdbccb0",
+            "x": 50,
+            "y": 38.7,
+            "zoom": 1
+          }
+        }
+      },
+      "published_at": "2026-12-17T10:21:07.061Z",
+      "published_by": "local admin"
+    },
+    {
+      "id": "88640871-1d24-41ac-8140-9a2d8bcb6c5e",
+      "settings": {
+        "template": "bell",
+        "accent": "#055E54",
+        "font": "default",
+        "corners": "default",
+        "spacing": "default",
+        "header": {
+          "style": "template",
+          "cover": null,
+          "overlay": 60,
+          "logoSize": "m",
+          "logoShape": "circle",
+          "pattern": "none",
+          "layout": "hero",
+          "align": "left",
+          "surface": "white",
+          "textTone": "auto",
+          "coverType": "video",
+          "coverColor": null,
+          "coverColor2": null,
+          "video": "https://www.youtube.com/watch?v=CPOs9kdeObs&list=RDCPOs9kdeObs&start_radio=1",
+          "coverHeight": 420,
+          "coverDim": 20,
+          "focal": 50,
+          "showLogo": true,
+          "logoFrame": false,
+          "showBadge": false,
+          "nameSize": "m",
+          "showTagline": true,
+          "meta": {
+            "category": true,
+            "location": true,
+            "type": true
+          },
+          "stats": {
+            "employees": true,
+            "followers": true
+          },
+          "showSocials": false,
+          "showFollow": true,
+          "showJobsButton": true,
+          "buttons": [],
+          "announce": false,
+          "announceStyle": "brand",
+          "announceLink": "",
+          "tabs": true,
+          "tabsStyle": "underline",
+          "tabsAlign": "left",
+          "tabsSticky": true
+        },
+        "sections": {
+          "about": true,
+          "stats": true,
+          "details": true,
+          "gallery": false,
+          "perks": false,
+          "jobs": false,
+          "offices": true,
+          "socials": false,
+          "people": true,
+          "join": false,
+          "videos": false,
+          "values": false,
+          "jobsApp": false,
+          "updatesApp": false
+        },
+        "blocks": {
+          "c_f5h3df0": {
+            "type": "text",
+            "data": {
+              "heading": "Hello",
+              "body": "Hello Augest Moon where are the stars of the night , to promise me to serve its been cloudy all night , and the weather man said"
+            }
+          }
+        },
+        "styles": {
+          "perks": {
+            "variant": "tiles",
+            "columns": 2,
+            "background": "image",
+            "bgImage": null,
+            "hiddenItems": [
+              "competitive salaries",
+              "flexible working hours",
+              "health insurance",
+              "onsite gyms",
+              "travel per diems"
+            ]
+          },
+          "c_f5h3df0": {
+            "background": "white"
+          }
+        },
+        "layout": {
+          "bell": {
+            "zones": {
+              "z_4qfunj5": [
+                "about",
+                "offices",
+                "details",
+                "stats"
+              ],
+              "z_hyyoifo": [
+                "c_f5h3df0"
+              ],
+              "main": [
+                "gallery",
+                "values",
+                "jobs",
+                "videos"
+              ],
+              "side": [
+                "people",
+                "join",
+                "socials",
+                "perks"
+              ]
+            },
+            "widths": {
+              "offices": 6,
+              "details": 6
+            },
+            "rows": [
+              {
+                "id": "r_6adly0y",
+                "cols": [
+                  "z_4qfunj5"
+                ]
+              },
+              {
+                "id": "r_a8n62lx",
+                "cols": [
+                  "z_hyyoifo"
+                ]
+              },
+              {
+                "id": "r_main",
+                "cols": [
+                  "main",
+                  "side"
+                ],
+                "split": [
+                  80,
+                  20
+                ]
+              }
+            ]
+          },
+          "bell-updates": {
+            "widths": {}
+          }
+        },
+        "photoOrder": [],
+        "text": {},
+        "schemaVersion": 1,
+        "values": [
+          {
+            "title": "Customer Centric",
+            "body": "We prioritize our clients and candidates in every decision we make."
+          },
+          {
+            "title": "Innovation Focused",
+            "body": "Constantly pushing the boundaries of what's possible in recruitment."
+          },
+          {
+            "title": "Better Together",
+            "body": "Diversity and collaboration are the fuels for our shared success."
+          },
+          {
+            "title": "Act with Speed",
+            "body": "We value efficient communication and rapid iterations."
+          }
+        ],
+        "hiddenTabs": [],
+        "pageBg": "default",
+        "pageBgColor": null,
+        "cardStyle": "default",
+        "pages": {
+          "jobs": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": false,
+              "perks": false,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": false,
+              "values": false,
+              "jobsApp": true,
+              "updatesApp": false
+            },
+            "styles": {},
+            "blocks": {}
+          },
+          "life": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": true,
+              "perks": true,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": true,
+              "values": true,
+              "jobsApp": false,
+              "updatesApp": false
+            },
+            "styles": {},
+            "blocks": {}
+          },
+          "updates": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": false,
+              "perks": false,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": false,
+              "values": false,
+              "jobsApp": false,
+              "updatesApp": true
+            },
+            "styles": {},
+            "blocks": {}
+          }
+        },
+        "crops": {
+          "cover": {
+            "src": "https://cdndev.bell.careers/images/Media_9.jpeg?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=bell-storage-dev%40warm-mediator-461307-r0.iam.gserviceaccount.com%2F20261217%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20261217T063818Z&X-Goog-Expires=21600&X-Goog-SignedHeaders=host&X-Goog-Signature=58b10165e19adf2871b6bf5c17a8599ac4dd48ad29e63e0f23dd0d1881dd58dde9f43616284a9cf29a721d8d5ce6fee1b2e38c3d2606ec0e713c4c4dd3f64409619f5deb74336865d9e792f18b0471411ed08ac028e228ca8f3c3857c840a1dc04e82ae3a605e98ba9ac207848cfa5740eeee5c49d0c7a948e4a354cb77dfec6dbfa103c466e15d8edcd5624c795b1f4fe0f87688aba4575b04b8325093bd71507ed94dfa0f8115f006ae65d38597f66c76e3694cc868e87da304bde69ce6458b44a8b86d0e0563fbf2e117b22fbe4aa6a574c81295f0175c094f26ee8cacffd80a572d377bd136b0fe671c9126f7a8df0701c07a2d892d0c95ca2902fdbccb0",
+            "x": 50,
+            "y": 38.7,
+            "zoom": 1
+          }
+        }
+      },
+      "published_at": "2026-12-17T10:19:19.965Z",
+      "published_by": "local admin"
+    },
+    {
+      "id": "f1790f09-4109-4ba8-95fc-738ebf9a0ea1",
+      "settings": {
+        "template": "bell",
+        "accent": "#055E54",
+        "font": "default",
+        "corners": "default",
+        "spacing": "default",
+        "header": {
+          "style": "template",
+          "cover": null,
+          "overlay": 60,
+          "logoSize": "m",
+          "logoShape": "circle",
+          "pattern": "none",
+          "layout": "hero",
+          "align": "left",
+          "surface": "white",
+          "textTone": "auto",
+          "coverType": "video",
+          "coverColor": null,
+          "coverColor2": null,
+          "video": null,
+          "coverHeight": 420,
+          "coverDim": 20,
+          "focal": 50,
+          "showLogo": true,
+          "logoFrame": false,
+          "showBadge": false,
+          "nameSize": "m",
+          "showTagline": true,
+          "meta": {
+            "category": true,
+            "location": true,
+            "type": true
+          },
+          "stats": {
+            "employees": true,
+            "followers": true
+          },
+          "showSocials": false,
+          "showFollow": true,
+          "showJobsButton": true,
+          "buttons": [],
+          "announce": false,
+          "announceStyle": "brand",
+          "announceLink": "",
+          "tabs": true,
+          "tabsStyle": "underline",
+          "tabsAlign": "left",
+          "tabsSticky": true
+        },
+        "sections": {
+          "about": true,
+          "stats": true,
+          "details": true,
+          "gallery": false,
+          "perks": false,
+          "jobs": false,
+          "offices": true,
+          "socials": false,
+          "people": true,
+          "join": false,
+          "videos": false,
+          "values": false,
+          "jobsApp": false,
+          "updatesApp": false
+        },
+        "blocks": {
+          "c_f5h3df0": {
+            "type": "text",
+            "data": {
+              "heading": "Hello",
+              "body": "Hello Augest Moon where are the stars of the night , to promise me to serve its been cloudy all night , and the weather man said"
+            }
+          }
+        },
+        "styles": {
+          "perks": {
+            "variant": "tiles",
+            "columns": 2,
+            "background": "image",
+            "bgImage": null,
+            "hiddenItems": [
+              "competitive salaries",
+              "flexible working hours",
+              "health insurance",
+              "onsite gyms",
+              "travel per diems"
+            ]
+          },
+          "c_f5h3df0": {
+            "background": "white"
+          }
+        },
+        "layout": {
+          "bell": {
+            "zones": {
+              "z_4qfunj5": [
+                "about",
+                "offices",
+                "details",
+                "stats"
+              ],
+              "z_hyyoifo": [
+                "c_f5h3df0"
+              ],
+              "main": [
+                "gallery",
+                "values",
+                "jobs",
+                "videos"
+              ],
+              "side": [
+                "people",
+                "join",
+                "socials",
+                "perks"
+              ]
+            },
+            "widths": {
+              "offices": 6,
+              "details": 6
+            },
+            "rows": [
+              {
+                "id": "r_6adly0y",
+                "cols": [
+                  "z_4qfunj5"
+                ]
+              },
+              {
+                "id": "r_a8n62lx",
+                "cols": [
+                  "z_hyyoifo"
+                ]
+              },
+              {
+                "id": "r_main",
+                "cols": [
+                  "main",
+                  "side"
+                ],
+                "split": [
+                  80,
+                  20
+                ]
+              }
+            ]
+          },
+          "bell-updates": {
+            "widths": {}
+          }
+        },
+        "photoOrder": [],
+        "text": {},
+        "schemaVersion": 1,
+        "values": [
+          {
+            "title": "Customer Centric",
+            "body": "We prioritize our clients and candidates in every decision we make."
+          },
+          {
+            "title": "Innovation Focused",
+            "body": "Constantly pushing the boundaries of what's possible in recruitment."
+          },
+          {
+            "title": "Better Together",
+            "body": "Diversity and collaboration are the fuels for our shared success."
+          },
+          {
+            "title": "Act with Speed",
+            "body": "We value efficient communication and rapid iterations."
+          }
+        ],
+        "hiddenTabs": [],
+        "pageBg": "default",
+        "pageBgColor": null,
+        "cardStyle": "default",
+        "pages": {
+          "jobs": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": false,
+              "perks": false,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": false,
+              "values": false,
+              "jobsApp": true,
+              "updatesApp": false
+            },
+            "styles": {},
+            "blocks": {}
+          },
+          "life": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": true,
+              "perks": true,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": true,
+              "values": true,
+              "jobsApp": false,
+              "updatesApp": false
+            },
+            "styles": {},
+            "blocks": {}
+          },
+          "updates": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": false,
+              "perks": false,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": false,
+              "values": false,
+              "jobsApp": false,
+              "updatesApp": true
+            },
+            "styles": {},
+            "blocks": {}
+          }
+        },
+        "crops": {
+          "cover": {
+            "src": "https://cdndev.bell.careers/images/Media_9.jpeg?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=bell-storage-dev%40warm-mediator-461307-r0.iam.gserviceaccount.com%2F20261217%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20261217T063818Z&X-Goog-Expires=21600&X-Goog-SignedHeaders=host&X-Goog-Signature=58b10165e19adf2871b6bf5c17a8599ac4dd48ad29e63e0f23dd0d1881dd58dde9f43616284a9cf29a721d8d5ce6fee1b2e38c3d2606ec0e713c4c4dd3f64409619f5deb74336865d9e792f18b0471411ed08ac028e228ca8f3c3857c840a1dc04e82ae3a605e98ba9ac207848cfa5740eeee5c49d0c7a948e4a354cb77dfec6dbfa103c466e15d8edcd5624c795b1f4fe0f87688aba4575b04b8325093bd71507ed94dfa0f8115f006ae65d38597f66c76e3694cc868e87da304bde69ce6458b44a8b86d0e0563fbf2e117b22fbe4aa6a574c81295f0175c094f26ee8cacffd80a572d377bd136b0fe671c9126f7a8df0701c07a2d892d0c95ca2902fdbccb0",
+            "x": 50,
+            "y": 38.7,
+            "zoom": 1
+          }
+        }
+      },
+      "published_at": "2026-12-17T09:57:01.742Z",
+      "published_by": "local admin"
+    },
+    {
+      "id": "a6e50d0f-4ffe-46c1-bb49-b5894af8e810",
+      "settings": {
+        "template": "bell",
+        "accent": "#055E54",
+        "font": "default",
+        "corners": "default",
+        "spacing": "default",
+        "header": {
+          "style": "template",
+          "cover": null,
+          "overlay": 60,
+          "logoSize": "m",
+          "logoShape": "circle",
+          "pattern": "none",
+          "layout": "hero",
+          "align": "left",
+          "surface": "white",
+          "textTone": "auto",
+          "coverType": "video",
+          "coverColor": null,
+          "coverColor2": null,
+          "video": null,
+          "coverHeight": 420,
+          "coverDim": 20,
+          "focal": 50,
+          "showLogo": true,
+          "logoFrame": false,
+          "showBadge": false,
+          "nameSize": "m",
+          "showTagline": true,
+          "meta": {
+            "category": true,
+            "location": true,
+            "type": true
+          },
+          "stats": {
+            "employees": true,
+            "followers": true
+          },
+          "showSocials": false,
+          "showFollow": true,
+          "showJobsButton": true,
+          "buttons": [],
+          "announce": false,
+          "announceStyle": "brand",
+          "announceLink": "",
+          "tabs": true,
+          "tabsStyle": "underline",
+          "tabsAlign": "left",
+          "tabsSticky": true
+        },
+        "sections": {
+          "about": true,
+          "stats": true,
+          "details": true,
+          "gallery": false,
+          "perks": false,
+          "jobs": false,
+          "offices": true,
+          "socials": false,
+          "people": true,
+          "join": false,
+          "videos": false,
+          "values": false,
+          "jobsApp": false,
+          "updatesApp": false
+        },
+        "blocks": {
+          "c_f5h3df0": {
+            "type": "text",
+            "data": {
+              "heading": "Hello",
+              "body": "Hello Augest Moon where are the stars of the night , to promise me to serve its been cloudy all night , and the weather man said"
+            }
+          }
+        },
+        "styles": {
+          "perks": {
+            "variant": "tiles",
+            "columns": 2,
+            "background": "image",
+            "bgImage": null,
+            "hiddenItems": [
+              "competitive salaries",
+              "flexible working hours",
+              "health insurance",
+              "onsite gyms",
+              "travel per diems"
+            ]
+          },
+          "c_f5h3df0": {
+            "background": "white"
+          }
+        },
+        "layout": {
+          "bell": {
+            "zones": {
+              "z_4qfunj5": [
+                "about",
+                "offices",
+                "details",
+                "stats"
+              ],
+              "z_hyyoifo": [
+                "c_f5h3df0"
+              ],
+              "main": [
+                "gallery",
+                "values",
+                "jobs",
+                "videos"
+              ],
+              "side": [
+                "people",
+                "join",
+                "socials",
+                "perks"
+              ]
+            },
+            "widths": {
+              "offices": 6,
+              "details": 6
+            },
+            "rows": [
+              {
+                "id": "r_6adly0y",
+                "cols": [
+                  "z_4qfunj5"
+                ]
+              },
+              {
+                "id": "r_a8n62lx",
+                "cols": [
+                  "z_hyyoifo"
+                ]
+              },
+              {
+                "id": "r_main",
+                "cols": [
+                  "main",
+                  "side"
+                ],
+                "split": [
+                  80,
+                  20
+                ]
+              }
+            ]
+          },
+          "bell-updates": {
+            "widths": {}
+          }
+        },
+        "photoOrder": [],
+        "text": {},
+        "schemaVersion": 1,
+        "values": [
+          {
+            "title": "Customer Centric",
+            "body": "We prioritize our clients and candidates in every decision we make."
+          },
+          {
+            "title": "Innovation Focused",
+            "body": "Constantly pushing the boundaries of what's possible in recruitment."
+          },
+          {
+            "title": "Better Together",
+            "body": "Diversity and collaboration are the fuels for our shared success."
+          },
+          {
+            "title": "Act with Speed",
+            "body": "We value efficient communication and rapid iterations."
+          }
+        ],
+        "hiddenTabs": [
+          "jobs",
+          "life"
+        ],
+        "pageBg": "default",
+        "pageBgColor": null,
+        "cardStyle": "default",
+        "pages": {
+          "jobs": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": false,
+              "perks": false,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": false,
+              "values": false,
+              "jobsApp": true,
+              "updatesApp": false
+            },
+            "styles": {},
+            "blocks": {}
+          },
+          "life": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": true,
+              "perks": true,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": true,
+              "values": true,
+              "jobsApp": false,
+              "updatesApp": false
+            },
+            "styles": {},
+            "blocks": {}
+          },
+          "updates": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": false,
+              "perks": false,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": false,
+              "values": false,
+              "jobsApp": false,
+              "updatesApp": true
+            },
+            "styles": {},
+            "blocks": {}
+          }
+        },
+        "crops": {
+          "cover": {
+            "src": "https://cdndev.bell.careers/images/Media_9.jpeg?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=bell-storage-dev%40warm-mediator-461307-r0.iam.gserviceaccount.com%2F20261217%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20261217T063818Z&X-Goog-Expires=21600&X-Goog-SignedHeaders=host&X-Goog-Signature=58b10165e19adf2871b6bf5c17a8599ac4dd48ad29e63e0f23dd0d1881dd58dde9f43616284a9cf29a721d8d5ce6fee1b2e38c3d2606ec0e713c4c4dd3f64409619f5deb74336865d9e792f18b0471411ed08ac028e228ca8f3c3857c840a1dc04e82ae3a605e98ba9ac207848cfa5740eeee5c49d0c7a948e4a354cb77dfec6dbfa103c466e15d8edcd5624c795b1f4fe0f87688aba4575b04b8325093bd71507ed94dfa0f8115f006ae65d38597f66c76e3694cc868e87da304bde69ce6458b44a8b86d0e0563fbf2e117b22fbe4aa6a574c81295f0175c094f26ee8cacffd80a572d377bd136b0fe671c9126f7a8df0701c07a2d892d0c95ca2902fdbccb0",
+            "x": 50,
+            "y": 38.7,
+            "zoom": 1
+          }
+        }
+      },
+      "published_at": "2026-12-17T09:56:34.653Z",
+      "published_by": "local admin"
+    },
+    {
+      "id": "cbce1686-f305-40a8-a6c0-9ceaf7bf32b2",
+      "settings": {
+        "template": "bell",
+        "accent": "#055E54",
+        "font": "default",
+        "corners": "default",
+        "spacing": "default",
+        "header": {
+          "style": "template",
+          "cover": "photo:69",
+          "overlay": 60,
+          "logoSize": "m",
+          "logoShape": "rounded",
+          "pattern": "none",
+          "layout": "hero",
+          "align": "left",
+          "surface": "white",
+          "textTone": "auto",
+          "coverType": "image",
+          "coverColor": null,
+          "coverColor2": null,
+          "video": null,
+          "coverHeight": 420,
+          "coverDim": 20,
+          "focal": 50,
+          "showLogo": true,
+          "logoFrame": true,
+          "showBadge": true,
+          "nameSize": "m",
+          "showTagline": true,
+          "meta": {
+            "category": true,
+            "location": true,
+            "type": true
+          },
+          "stats": {
+            "employees": true,
+            "followers": true
+          },
+          "showSocials": false,
+          "showFollow": true,
+          "showJobsButton": true,
+          "buttons": [],
+          "announce": false,
+          "announceStyle": "brand",
+          "announceLink": "",
+          "tabs": true,
+          "tabsStyle": "underline",
+          "tabsAlign": "left",
+          "tabsSticky": true
+        },
+        "sections": {
+          "about": true,
+          "stats": true,
+          "details": true,
+          "gallery": false,
+          "perks": true,
+          "jobs": false,
+          "offices": true,
+          "socials": false,
+          "people": true,
+          "join": false,
+          "videos": false,
+          "values": false,
+          "jobsApp": false,
+          "updatesApp": false
+        },
+        "blocks": {},
+        "styles": {
+          "perks": {
+            "variant": "tiles",
+            "columns": 2,
+            "background": "image",
+            "bgImage": null,
+            "hiddenItems": [
+              "competitive salaries",
+              "flexible working hours",
+              "health insurance",
+              "onsite gyms",
+              "travel per diems"
+            ]
+          }
+        },
+        "layout": {
+          "bell": {
+            "zones": {
+              "main": [
+                "details",
+                "offices",
+                "stats",
+                "gallery",
+                "values",
+                "jobs",
+                "videos"
+              ],
+              "side": [
+                "people",
+                "join",
+                "socials",
+                "about",
+                "perks"
+              ]
+            },
+            "widths": {}
+          }
+        },
+        "photoOrder": [],
+        "text": {},
+        "schemaVersion": 1,
+        "values": [
+          {
+            "title": "Customer Centric",
+            "body": "We prioritize our clients and candidates in every decision we make."
+          },
+          {
+            "title": "Innovation Focused",
+            "body": "Constantly pushing the boundaries of what's possible in recruitment."
+          },
+          {
+            "title": "Better Together",
+            "body": "Diversity and collaboration are the fuels for our shared success."
+          },
+          {
+            "title": "Act with Speed",
+            "body": "We value efficient communication and rapid iterations."
+          }
+        ],
+        "hiddenTabs": [
+          "jobs",
+          "life"
+        ],
+        "pageBg": "default",
+        "pageBgColor": null,
+        "cardStyle": "default",
+        "pages": {
+          "jobs": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": false,
+              "perks": false,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": false,
+              "values": false,
+              "jobsApp": true,
+              "updatesApp": false
+            },
+            "styles": {},
+            "blocks": {}
+          },
+          "life": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": true,
+              "perks": true,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": true,
+              "values": true,
+              "jobsApp": false,
+              "updatesApp": false
+            },
+            "styles": {},
+            "blocks": {}
+          },
+          "updates": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": false,
+              "perks": false,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": false,
+              "values": false,
+              "jobsApp": false,
+              "updatesApp": true
+            },
+            "styles": {},
+            "blocks": {}
+          }
+        },
+        "crops": {
+          "cover": {
+            "src": "https://cdndev.bell.careers/images/Media_9.jpeg?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=bell-storage-dev%40warm-mediator-461307-r0.iam.gserviceaccount.com%2F20261217%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20261217T063818Z&X-Goog-Expires=21600&X-Goog-SignedHeaders=host&X-Goog-Signature=58b10165e19adf2871b6bf5c17a8599ac4dd48ad29e63e0f23dd0d1881dd58dde9f43616284a9cf29a721d8d5ce6fee1b2e38c3d2606ec0e713c4c4dd3f64409619f5deb74336865d9e792f18b0471411ed08ac028e228ca8f3c3857c840a1dc04e82ae3a605e98ba9ac207848cfa5740eeee5c49d0c7a948e4a354cb77dfec6dbfa103c466e15d8edcd5624c795b1f4fe0f87688aba4575b04b8325093bd71507ed94dfa0f8115f006ae65d38597f66c76e3694cc868e87da304bde69ce6458b44a8b86d0e0563fbf2e117b22fbe4aa6a574c81295f0175c094f26ee8cacffd80a572d377bd136b0fe671c9126f7a8df0701c07a2d892d0c95ca2902fdbccb0",
+            "x": 50,
+            "y": 38.7,
+            "zoom": 1
+          }
+        }
+      },
+      "published_at": "2026-12-17T09:33:46.769Z",
+      "published_by": "user 1964"
+    },
+    {
+      "id": "b31dc9c4-7640-457b-a6a5-8cdd1a6bae78",
+      "settings": {
+        "template": "bell",
+        "accent": "#055E54",
+        "font": "default",
+        "corners": "default",
+        "spacing": "default",
+        "header": {
+          "style": "template",
+          "cover": "photo:69",
+          "overlay": 60,
+          "logoSize": "m",
+          "logoShape": "rounded",
+          "pattern": "none",
+          "layout": "hero",
+          "align": "left",
+          "surface": "white",
+          "textTone": "auto",
+          "coverType": "image",
+          "coverColor": null,
+          "coverColor2": null,
+          "video": null,
+          "coverHeight": 420,
+          "coverDim": 20,
+          "focal": 50,
+          "showLogo": true,
+          "logoFrame": true,
+          "showBadge": true,
+          "nameSize": "m",
+          "showTagline": true,
+          "meta": {
+            "category": true,
+            "location": true,
+            "type": true
+          },
+          "stats": {
+            "employees": true,
+            "followers": true
+          },
+          "showSocials": false,
+          "showFollow": true,
+          "showJobsButton": true,
+          "buttons": [],
+          "announce": false,
+          "announceStyle": "brand",
+          "announceLink": "",
+          "tabs": true,
+          "tabsStyle": "underline",
+          "tabsAlign": "left",
+          "tabsSticky": true
+        },
+        "sections": {
+          "about": true,
+          "stats": true,
+          "details": true,
+          "gallery": false,
+          "perks": false,
+          "jobs": false,
+          "offices": true,
+          "socials": false,
+          "people": true,
+          "join": true,
+          "videos": false,
+          "values": false,
+          "jobsApp": false,
+          "updatesApp": false
+        },
+        "blocks": {},
+        "styles": {},
+        "layout": {},
+        "photoOrder": [],
+        "text": {},
+        "schemaVersion": 1,
+        "values": [
+          {
+            "title": "Customer Centric",
+            "body": "We prioritize our clients and candidates in every decision we make."
+          },
+          {
+            "title": "Innovation Focused",
+            "body": "Constantly pushing the boundaries of what's possible in recruitment."
+          },
+          {
+            "title": "Better Together",
+            "body": "Diversity and collaboration are the fuels for our shared success."
+          },
+          {
+            "title": "Act with Speed",
+            "body": "We value efficient communication and rapid iterations."
+          }
+        ],
+        "hiddenTabs": [],
+        "pageBg": "default",
+        "pageBgColor": null,
+        "cardStyle": "default",
+        "pages": {
+          "jobs": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": false,
+              "perks": false,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": false,
+              "values": false,
+              "jobsApp": true,
+              "updatesApp": false
+            },
+            "styles": {},
+            "blocks": {}
+          },
+          "life": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": true,
+              "perks": true,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": true,
+              "values": true,
+              "jobsApp": false,
+              "updatesApp": false
+            },
+            "styles": {},
+            "blocks": {}
+          },
+          "updates": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": false,
+              "perks": false,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": false,
+              "values": false,
+              "jobsApp": false,
+              "updatesApp": true
+            },
+            "styles": {},
+            "blocks": {}
+          }
+        },
+        "crops": {
+          "cover": {
+            "src": "https://cdndev.bell.careers/images/Media_11.jpeg?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=bell-storage-dev%40warm-mediator-461307-r0.iam.gserviceaccount.com%2F20261217%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20261217T025546Z&X-Goog-Expires=21600&X-Goog-SignedHeaders=host&X-Goog-Signature=38e9a9abf95deb4d65b170ec7f5e36c214cc4808bac524f80d9a5162c91b73e22554447c38ecdca8529804908416a3d505128299cb7e927070a4a5c1cd3d0d2c6d47747c0f43e5c963d789fb4dcb89d95cf7f908d45ab74238c8a177345846654343d117f99dcfe48d10d6284d1c9699e1a7f18e7ebe05a4ab759beb58078ef7a8230c525f38fff87ba6c755e8eeebe543e6ce8bdc450cfe5f3784ad2eab48bd765c5769260cbf295e8dc9ffc851597f4df28fd2fe0cebc8745946b20bbcab078eb4ec1bbce8dddad5257775e84f9b8533b184048a6883c9d11b563ee1571b3fa5802ab834b640734e485ddf02ca156caa32317902c498c16d3a32f10d56a488",
+            "x": 50,
+            "y": 42.2,
+            "zoom": 1
+          }
+        }
+      },
+      "published_at": "2026-12-17T04:23:31.728Z",
+      "published_by": "user 1964"
+    },
+    {
+      "id": "b1c61417-e704-40f8-8d7f-31c40fec9722",
+      "settings": {
+        "template": "bell",
+        "accent": "#055E54",
+        "font": "default",
+        "corners": "default",
+        "spacing": "default",
+        "header": {
+          "style": "template",
+          "cover": "photo:69",
+          "overlay": 60,
+          "logoSize": "m",
+          "logoShape": "rounded",
+          "pattern": "none",
+          "layout": "hero",
+          "align": "left",
+          "surface": "white",
+          "textTone": "auto",
+          "coverType": "image",
+          "coverColor": null,
+          "coverColor2": null,
+          "video": null,
+          "coverHeight": 420,
+          "coverDim": 20,
+          "focal": 50,
+          "showLogo": true,
+          "logoFrame": true,
+          "showBadge": true,
+          "nameSize": "m",
+          "showTagline": true,
+          "meta": {
+            "category": true,
+            "location": true,
+            "type": true
+          },
+          "stats": {
+            "employees": true,
+            "followers": true
+          },
+          "showSocials": false,
+          "showFollow": true,
+          "showJobsButton": true,
+          "buttons": [],
+          "announce": false,
+          "announceStyle": "brand",
+          "announceLink": "",
+          "tabs": true,
+          "tabsStyle": "underline",
+          "tabsAlign": "left",
+          "tabsSticky": true
+        },
+        "sections": {
+          "about": true,
+          "stats": true,
+          "details": true,
+          "gallery": false,
+          "perks": false,
+          "jobs": false,
+          "offices": true,
+          "socials": false,
+          "people": true,
+          "join": true,
+          "videos": false,
+          "values": false,
+          "jobsApp": false,
+          "updatesApp": false
+        },
+        "blocks": {},
+        "styles": {},
+        "layout": {},
+        "photoOrder": [],
+        "text": {},
+        "schemaVersion": 1,
+        "values": [
+          {
+            "title": "Customer Centric",
+            "body": "We prioritize our clients and candidates in every decision we make."
+          },
+          {
+            "title": "Innovation Focused",
+            "body": "Constantly pushing the boundaries of what's possible in recruitment."
+          },
+          {
+            "title": "Better Together",
+            "body": "Diversity and collaboration are the fuels for our shared success."
+          },
+          {
+            "title": "Act with Speed",
+            "body": "We value efficient communication and rapid iterations."
+          }
+        ],
+        "hiddenTabs": [],
+        "pageBg": "default",
+        "pageBgColor": null,
+        "cardStyle": "default",
+        "pages": {
+          "jobs": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": false,
+              "perks": false,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": false,
+              "values": false,
+              "jobsApp": true,
+              "updatesApp": false
+            },
+            "styles": {},
+            "blocks": {}
+          },
+          "life": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": true,
+              "perks": true,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": true,
+              "values": true,
+              "jobsApp": false,
+              "updatesApp": false
+            },
+            "styles": {},
+            "blocks": {}
+          },
+          "updates": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": false,
+              "perks": false,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": false,
+              "values": false,
+              "jobsApp": false,
+              "updatesApp": true
+            },
+            "styles": {},
+            "blocks": {}
+          }
+        }
+      },
+      "published_at": "2026-12-17T04:20:30.625Z",
+      "published_by": "user 1964"
+    },
+    {
+      "id": "a2f2fc14-ac31-417f-9ade-4f6effad0b0d",
+      "settings": {
+        "template": "bell",
+        "accent": "#055E54",
+        "font": "default",
+        "corners": "default",
+        "spacing": "default",
+        "header": {
+          "style": "template",
+          "cover": null,
+          "overlay": 60,
+          "logoSize": "m",
+          "logoShape": "rounded",
+          "pattern": "none",
+          "layout": "hero",
+          "align": "left",
+          "surface": "white",
+          "textTone": "auto",
+          "coverType": "image",
+          "coverColor": null,
+          "coverColor2": null,
+          "video": null,
+          "coverHeight": 420,
+          "coverDim": 20,
+          "focal": 50,
+          "showLogo": true,
+          "logoFrame": true,
+          "showBadge": true,
+          "nameSize": "m",
+          "showTagline": true,
+          "meta": {
+            "category": true,
+            "location": true,
+            "type": true
+          },
+          "stats": {
+            "employees": true,
+            "followers": true
+          },
+          "showSocials": false,
+          "showFollow": true,
+          "showJobsButton": true,
+          "buttons": [],
+          "announce": false,
+          "announceStyle": "brand",
+          "announceLink": "",
+          "tabs": true,
+          "tabsStyle": "underline",
+          "tabsAlign": "left",
+          "tabsSticky": true
+        },
+        "sections": {
+          "about": true,
+          "stats": true,
+          "details": true,
+          "gallery": false,
+          "perks": false,
+          "jobs": false,
+          "offices": true,
+          "socials": false,
+          "people": true,
+          "join": true,
+          "videos": false,
+          "values": false,
+          "jobsApp": false,
+          "updatesApp": false
+        },
+        "blocks": {},
+        "styles": {},
+        "layout": {},
+        "photoOrder": [],
+        "text": {},
+        "schemaVersion": 1,
+        "values": [
+          {
+            "title": "Customer Centric",
+            "body": "We prioritize our clients and candidates in every decision we make."
+          },
+          {
+            "title": "Innovation Focused",
+            "body": "Constantly pushing the boundaries of what's possible in recruitment."
+          },
+          {
+            "title": "Better Together",
+            "body": "Diversity and collaboration are the fuels for our shared success."
+          },
+          {
+            "title": "Act with Speed",
+            "body": "We value efficient communication and rapid iterations."
+          }
+        ],
+        "hiddenTabs": [],
+        "pageBg": "default",
+        "pageBgColor": null,
+        "cardStyle": "default",
+        "pages": {
+          "jobs": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": false,
+              "perks": false,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": false,
+              "values": false,
+              "jobsApp": true,
+              "updatesApp": false
+            },
+            "styles": {},
+            "blocks": {}
+          },
+          "life": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": true,
+              "perks": true,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": true,
+              "values": true,
+              "jobsApp": false,
+              "updatesApp": false
+            },
+            "styles": {},
+            "blocks": {}
+          },
+          "updates": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": false,
+              "perks": false,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": false,
+              "values": false,
+              "jobsApp": false,
+              "updatesApp": true
+            },
+            "styles": {},
+            "blocks": {}
+          }
+        }
+      },
+      "published_at": "2026-12-17T04:20:15.352Z",
+      "published_by": "user 1964"
+    },
+    {
+      "id": "3a65e623-1358-4587-85cb-0c0b200feb60",
+      "settings": {
+        "template": "bell",
+        "accent": "#055E54",
+        "font": "default",
+        "corners": "default",
+        "spacing": "default",
+        "header": {
+          "style": "template",
+          "cover": "photo:70",
+          "overlay": 60,
+          "logoSize": "m",
+          "logoShape": "rounded",
+          "pattern": "none",
+          "layout": "classic",
+          "align": "left",
+          "surface": "white",
+          "textTone": "auto",
+          "coverType": "image",
+          "coverColor": null,
+          "coverColor2": null,
+          "video": null,
+          "coverHeight": 120,
+          "coverDim": 20,
+          "focal": 50,
+          "showLogo": true,
+          "logoFrame": true,
+          "showBadge": true,
+          "nameSize": "m",
+          "showTagline": true,
+          "meta": {
+            "category": true,
+            "location": true,
+            "type": true
+          },
+          "stats": {
+            "employees": true,
+            "followers": true
+          },
+          "showSocials": false,
+          "showFollow": true,
+          "showJobsButton": true,
+          "buttons": [],
+          "announce": false,
+          "announceStyle": "brand",
+          "announceLink": "",
+          "tabs": true,
+          "tabsStyle": "underline",
+          "tabsAlign": "left",
+          "tabsSticky": true
+        },
+        "sections": {
+          "about": true,
+          "stats": true,
+          "details": true,
+          "gallery": false,
+          "perks": false,
+          "jobs": true,
+          "offices": true,
+          "socials": false,
+          "people": true,
+          "join": true,
+          "videos": false,
+          "values": false,
+          "jobsApp": false,
+          "updatesApp": false
+        },
+        "blocks": {
+          "c_mt1mqct": {
+            "type": "cta",
+            "data": {
+              "heading": "We're growing!",
+              "body": "SACHA Engineering is hiring across teams this quarter. Come build with us.",
+              "button": "Explore roles",
+              "link": "#jobs"
+            }
+          }
+        },
+        "styles": {
+          "c_mt1mqct": {
+            "background": "brand",
+            "variant": "banner"
+          }
+        },
+        "layout": {
+          "bell": {
+            "rows": [
+              {
+                "id": "r_6fu9xta",
+                "cols": [
+                  "z_c7d39jb"
+                ]
+              },
+              {
+                "id": "r_main",
+                "cols": [
+                  "main",
+                  "side"
+                ],
+                "split": [
+                  1.66,
+                  1
+                ]
+              }
+            ],
+            "zones": {
+              "z_c7d39jb": [
+                "about",
+                "offices",
+                "join"
+              ],
+              "main": [
+                "stats",
+                "details",
+                "gallery",
+                "values",
+                "videos",
+                "c_mt1mqct"
+              ],
+              "side": [
+                "people",
+                "perks",
+                "socials",
+                "jobs"
+              ]
+            },
+            "widths": {
+              "offices": 3,
+              "join": 6,
+              "about": 9
+            }
+          }
+        },
+        "photoOrder": [],
+        "text": {},
+        "schemaVersion": 1,
+        "values": [
+          {
+            "title": "Customer Centric",
+            "body": "We prioritize our clients and candidates in every decision we make."
+          },
+          {
+            "title": "Innovation Focused",
+            "body": "Constantly pushing the boundaries of what's possible in recruitment."
+          },
+          {
+            "title": "Better Together",
+            "body": "Diversity and collaboration are the fuels for our shared success."
+          },
+          {
+            "title": "Act with Speed",
+            "body": "We value efficient communication and rapid iterations."
+          }
+        ],
+        "hiddenTabs": [
+          "jobs"
+        ],
+        "pageBg": "default",
+        "pageBgColor": null,
+        "cardStyle": "default",
+        "pages": {
+          "jobs": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": false,
+              "perks": false,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": false,
+              "values": false,
+              "jobsApp": true,
+              "updatesApp": false
+            },
+            "styles": {},
+            "blocks": {}
+          },
+          "life": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": true,
+              "perks": true,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": true,
+              "values": true,
+              "jobsApp": false,
+              "updatesApp": false
+            },
+            "styles": {},
+            "blocks": {}
+          },
+          "updates": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": false,
+              "perks": false,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": false,
+              "values": false,
+              "jobsApp": false,
+              "updatesApp": true
+            },
+            "styles": {},
+            "blocks": {}
+          }
+        }
+      },
+      "published_at": "2026-12-11T05:13:12.813Z",
+      "published_by": "user 1964"
+    },
+    {
+      "id": "c9a56e4a-5a15-44fb-be60-ea6c7f397e44",
+      "settings": {
+        "template": "bell",
+        "accent": "#055E54",
+        "font": "default",
+        "corners": "default",
+        "spacing": "default",
+        "header": {
+          "style": "template",
+          "cover": null,
+          "overlay": 60,
+          "logoSize": "m",
+          "logoShape": "rounded",
+          "pattern": "none",
+          "layout": "classic",
+          "align": "left",
+          "surface": "white",
+          "textTone": "auto",
+          "coverType": "image",
+          "coverColor": null,
+          "coverColor2": null,
+          "video": null,
+          "coverHeight": 120,
+          "coverDim": 20,
+          "focal": 50,
+          "showLogo": true,
+          "logoFrame": true,
+          "showBadge": true,
+          "nameSize": "m",
+          "showTagline": true,
+          "meta": {
+            "category": true,
+            "location": true,
+            "type": true
+          },
+          "stats": {
+            "employees": true,
+            "followers": true
+          },
+          "showSocials": false,
+          "showFollow": true,
+          "showJobsButton": true,
+          "buttons": [],
+          "announce": false,
+          "announceStyle": "brand",
+          "announceLink": "",
+          "tabs": true,
+          "tabsStyle": "underline",
+          "tabsAlign": "left",
+          "tabsSticky": true
+        },
+        "sections": {
+          "about": true,
+          "stats": true,
+          "details": true,
+          "gallery": false,
+          "perks": false,
+          "jobs": true,
+          "offices": true,
+          "socials": false,
+          "people": true,
+          "join": true,
+          "videos": false,
+          "values": false,
+          "jobsApp": false,
+          "updatesApp": false
+        },
+        "blocks": {
+          "c_mt1mqct": {
+            "type": "cta",
+            "data": {
+              "heading": "We're growing!",
+              "body": "SACHA Engineering is hiring across teams this quarter. Come build with us.",
+              "button": "Explore roles",
+              "link": "#jobs"
+            }
+          }
+        },
+        "styles": {
+          "c_mt1mqct": {
+            "background": "brand",
+            "variant": "banner"
+          }
+        },
+        "layout": {
+          "bell": {
+            "rows": [
+              {
+                "id": "r_6fu9xta",
+                "cols": [
+                  "z_c7d39jb"
+                ]
+              },
+              {
+                "id": "r_main",
+                "cols": [
+                  "main",
+                  "side"
+                ],
+                "split": [
+                  1.66,
+                  1
+                ]
+              }
+            ],
+            "zones": {
+              "z_c7d39jb": [
+                "about",
+                "offices",
+                "join"
+              ],
+              "main": [
+                "stats",
+                "details",
+                "gallery",
+                "values",
+                "videos",
+                "c_mt1mqct"
+              ],
+              "side": [
+                "people",
+                "perks",
+                "socials",
+                "jobs"
+              ]
+            },
+            "widths": {
+              "about": 6,
+              "offices": 6,
+              "join": 6
+            }
+          }
+        },
+        "photoOrder": [],
+        "text": {},
+        "schemaVersion": 1,
+        "values": [
+          {
+            "title": "Customer Centric",
+            "body": "We prioritize our clients and candidates in every decision we make."
+          },
+          {
+            "title": "Innovation Focused",
+            "body": "Constantly pushing the boundaries of what's possible in recruitment."
+          },
+          {
+            "title": "Better Together",
+            "body": "Diversity and collaboration are the fuels for our shared success."
+          },
+          {
+            "title": "Act with Speed",
+            "body": "We value efficient communication and rapid iterations."
+          }
+        ],
+        "hiddenTabs": [
+          "jobs"
+        ],
+        "pageBg": "default",
+        "pageBgColor": null,
+        "cardStyle": "default",
+        "pages": {
+          "jobs": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": false,
+              "perks": false,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": false,
+              "values": false,
+              "jobsApp": true,
+              "updatesApp": false
+            },
+            "styles": {},
+            "blocks": {}
+          },
+          "life": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": true,
+              "perks": true,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": true,
+              "values": true,
+              "jobsApp": false,
+              "updatesApp": false
+            },
+            "styles": {},
+            "blocks": {}
+          },
+          "updates": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": false,
+              "perks": false,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": false,
+              "values": false,
+              "jobsApp": false,
+              "updatesApp": true
+            },
+            "styles": {},
+            "blocks": {}
+          }
+        }
+      },
+      "published_at": "2026-12-11T04:52:05.283Z",
+      "published_by": "user 1964"
+    },
+    {
+      "id": "46d86d9f-66d4-4a1d-8b4b-c968c9c3554d",
+      "settings": {
+        "template": "bell",
+        "accent": "#055E54",
+        "font": "default",
+        "corners": "default",
+        "spacing": "default",
+        "header": {
+          "style": "template",
+          "cover": null,
+          "overlay": 60,
+          "logoSize": "m",
+          "logoShape": "rounded",
+          "pattern": "none",
+          "layout": "classic",
+          "align": "left",
+          "surface": "white",
+          "textTone": "auto",
+          "coverType": "image",
+          "coverColor": null,
+          "coverColor2": null,
+          "video": null,
+          "coverHeight": 120,
+          "coverDim": 20,
+          "focal": 50,
+          "showLogo": true,
+          "logoFrame": true,
+          "showBadge": true,
+          "nameSize": "m",
+          "showTagline": true,
+          "meta": {
+            "category": true,
+            "location": true,
+            "type": true
+          },
+          "stats": {
+            "employees": true,
+            "followers": true
+          },
+          "showSocials": false,
+          "showFollow": true,
+          "showJobsButton": true,
+          "buttons": [],
+          "announce": false,
+          "announceStyle": "brand",
+          "announceLink": "",
+          "tabs": true,
+          "tabsStyle": "underline",
+          "tabsAlign": "left",
+          "tabsSticky": true
+        },
+        "sections": {
+          "about": true,
+          "stats": true,
+          "details": true,
+          "gallery": false,
+          "perks": false,
+          "jobs": false,
+          "offices": true,
+          "socials": false,
+          "people": true,
+          "join": true,
+          "videos": false,
+          "values": false,
+          "jobsApp": false,
+          "updatesApp": false
+        },
+        "blocks": {
+          "c_mt1mqct": {
+            "type": "cta",
+            "data": {
+              "heading": "We're growing!",
+              "body": "SACHA Engineering is hiring across teams this quarter. Come build with us.",
+              "button": "Explore roles",
+              "link": "#jobs"
+            }
+          }
+        },
+        "styles": {
+          "c_mt1mqct": {
+            "background": "brand",
+            "variant": "banner"
+          }
+        },
+        "layout": {
+          "bell": {
+            "rows": [
+              {
+                "id": "r_6fu9xta",
+                "cols": [
+                  "z_c7d39jb"
+                ]
+              },
+              {
+                "id": "r_main",
+                "cols": [
+                  "main",
+                  "side"
+                ],
+                "split": [
+                  1.66,
+                  1
+                ]
+              }
+            ],
+            "zones": {
+              "z_c7d39jb": [
+                "about"
+              ],
+              "main": [
+                "stats",
+                "details",
+                "gallery",
+                "values",
+                "jobs",
+                "videos",
+                "c_mt1mqct"
+              ],
+              "side": [
+                "people",
+                "offices",
+                "join",
+                "perks",
+                "socials"
+              ]
+            }
+          }
+        },
+        "photoOrder": [],
+        "text": {},
+        "schemaVersion": 1,
+        "values": [
+          {
+            "title": "Customer Centric",
+            "body": "We prioritize our clients and candidates in every decision we make."
+          },
+          {
+            "title": "Innovation Focused",
+            "body": "Constantly pushing the boundaries of what's possible in recruitment."
+          },
+          {
+            "title": "Better Together",
+            "body": "Diversity and collaboration are the fuels for our shared success."
+          },
+          {
+            "title": "Act with Speed",
+            "body": "We value efficient communication and rapid iterations."
+          }
+        ],
+        "hiddenTabs": [
+          "jobs"
+        ],
+        "pageBg": "default",
+        "pageBgColor": null,
+        "cardStyle": "default",
+        "pages": {
+          "jobs": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": false,
+              "perks": false,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": false,
+              "values": false,
+              "jobsApp": true,
+              "updatesApp": false
+            },
+            "styles": {},
+            "blocks": {}
+          },
+          "life": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": true,
+              "perks": true,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": true,
+              "values": true,
+              "jobsApp": false,
+              "updatesApp": false
+            },
+            "styles": {},
+            "blocks": {}
+          },
+          "updates": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": false,
+              "perks": false,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": false,
+              "values": false,
+              "jobsApp": false,
+              "updatesApp": true
+            },
+            "styles": {},
+            "blocks": {}
+          }
+        }
+      },
+      "published_at": "2026-12-11T04:44:53.049Z",
+      "published_by": "user 1964"
+    },
+    {
+      "id": "2c0612b7-8e2a-4f80-a6f5-ae16088fd1b8",
+      "settings": {
+        "template": "bell",
+        "accent": "#055E54",
+        "font": "default",
+        "corners": "default",
+        "spacing": "default",
+        "header": {
+          "style": "template",
+          "cover": null,
+          "overlay": 60,
+          "logoSize": "m",
+          "logoShape": "rounded",
+          "pattern": "none",
+          "layout": "classic",
+          "align": "left",
+          "surface": "white",
+          "textTone": "auto",
+          "coverType": "image",
+          "coverColor": null,
+          "coverColor2": null,
+          "video": null,
+          "coverHeight": 120,
+          "coverDim": 20,
+          "focal": 50,
+          "showLogo": true,
+          "logoFrame": true,
+          "showBadge": true,
+          "nameSize": "m",
+          "showTagline": true,
+          "meta": {
+            "category": true,
+            "location": true,
+            "type": true
+          },
+          "stats": {
+            "employees": true,
+            "followers": true
+          },
+          "showSocials": false,
+          "showFollow": true,
+          "showJobsButton": true,
+          "buttons": [],
+          "announce": false,
+          "announceStyle": "brand",
+          "announceLink": "",
+          "tabs": true,
+          "tabsStyle": "underline",
+          "tabsAlign": "left",
+          "tabsSticky": true
+        },
+        "sections": {
+          "about": true,
+          "stats": true,
+          "details": true,
+          "gallery": false,
+          "perks": false,
+          "jobs": false,
+          "offices": true,
+          "socials": false,
+          "people": true,
+          "join": true,
+          "videos": false,
+          "values": false,
+          "jobsApp": false,
+          "updatesApp": false
+        },
+        "blocks": {
+          "c_mt1mqct": {
+            "type": "cta",
+            "data": {
+              "heading": "We're growing!",
+              "body": "SACHA Engineering is hiring across teams this quarter. Come build with us.",
+              "button": "Explore roles",
+              "link": "#jobs"
+            }
+          }
+        },
+        "styles": {
+          "c_mt1mqct": {
+            "background": "brand",
+            "variant": "banner"
+          }
+        },
+        "layout": {
+          "bell": {
+            "rows": [
+              {
+                "id": "r_6fu9xta",
+                "cols": [
+                  "z_c7d39jb"
+                ]
+              },
+              {
+                "id": "r_main",
+                "cols": [
+                  "main",
+                  "side"
+                ],
+                "split": [
+                  1.66,
+                  1
+                ]
+              }
+            ],
+            "zones": {
+              "z_c7d39jb": [
+                "about"
+              ],
+              "main": [
+                "stats",
+                "details",
+                "gallery",
+                "values",
+                "jobs",
+                "videos",
+                "c_mt1mqct"
+              ],
+              "side": [
+                "people",
+                "offices",
+                "join",
+                "perks",
+                "socials"
+              ]
+            }
+          }
+        },
+        "photoOrder": [],
+        "text": {},
+        "schemaVersion": 1,
+        "values": [
+          {
+            "title": "Customer Centric",
+            "body": "We prioritize our clients and candidates in every decision we make."
+          },
+          {
+            "title": "Innovation Focused",
+            "body": "Constantly pushing the boundaries of what's possible in recruitment."
+          },
+          {
+            "title": "Better Together",
+            "body": "Diversity and collaboration are the fuels for our shared success."
+          },
+          {
+            "title": "Act with Speed",
+            "body": "We value efficient communication and rapid iterations."
+          }
+        ],
+        "hiddenTabs": [],
+        "pageBg": "default",
+        "pageBgColor": null,
+        "cardStyle": "default",
+        "pages": {
+          "jobs": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": false,
+              "perks": false,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": false,
+              "values": false,
+              "jobsApp": true,
+              "updatesApp": false
+            },
+            "styles": {},
+            "blocks": {}
+          },
+          "life": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": true,
+              "perks": true,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": true,
+              "values": true,
+              "jobsApp": false,
+              "updatesApp": false
+            },
+            "styles": {},
+            "blocks": {}
+          },
+          "updates": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": false,
+              "perks": false,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": false,
+              "values": false,
+              "jobsApp": false,
+              "updatesApp": true
+            },
+            "styles": {},
+            "blocks": {}
+          }
+        }
+      },
+      "published_at": "2026-12-11T04:39:57.402Z",
+      "published_by": "user 1964"
+    },
+    {
+      "id": "27b1f24c-cba2-466d-8b8a-a46622ebeee5",
+      "settings": {
+        "template": "bell",
+        "accent": "#055E54",
+        "font": "default",
+        "corners": "default",
+        "spacing": "default",
+        "header": {
+          "style": "template",
+          "cover": null,
+          "overlay": 60,
+          "logoSize": "m",
+          "logoShape": "rounded",
+          "pattern": "none",
+          "layout": "hero",
+          "align": "left",
+          "surface": "white",
+          "textTone": "auto",
+          "coverType": "image",
+          "coverColor": null,
+          "coverColor2": null,
+          "video": null,
+          "coverHeight": 420,
+          "coverDim": 20,
+          "focal": 50,
+          "showLogo": true,
+          "logoFrame": true,
+          "showBadge": true,
+          "nameSize": "m",
+          "showTagline": true,
+          "meta": {
+            "category": true,
+            "location": true,
+            "type": true
+          },
+          "stats": {
+            "employees": true,
+            "followers": true
+          },
+          "showSocials": false,
+          "showFollow": true,
+          "showJobsButton": true,
+          "buttons": [],
+          "announce": false,
+          "announceStyle": "brand",
+          "announceLink": "",
+          "tabs": true,
+          "tabsStyle": "underline",
+          "tabsAlign": "left",
+          "tabsSticky": true
+        },
+        "sections": {
+          "about": true,
+          "stats": true,
+          "details": true,
+          "gallery": false,
+          "perks": false,
+          "jobs": false,
+          "offices": true,
+          "socials": false,
+          "people": true,
+          "join": true,
+          "videos": false,
+          "values": false,
+          "jobsApp": false,
+          "updatesApp": false
+        },
+        "blocks": {
+          "c_mt1mqct": {
+            "type": "cta",
+            "data": {
+              "heading": "We're growing!",
+              "body": "SACHA Engineering is hiring across teams this quarter. Come build with us.",
+              "button": "Explore roles",
+              "link": "#jobs"
+            }
+          }
+        },
+        "styles": {
+          "c_mt1mqct": {
+            "background": "brand",
+            "variant": "banner"
+          }
+        },
+        "layout": {
+          "bell": {
+            "rows": [
+              {
+                "id": "r_6fu9xta",
+                "cols": [
+                  "z_c7d39jb"
+                ]
+              },
+              {
+                "id": "r_main",
+                "cols": [
+                  "main",
+                  "side"
+                ],
+                "split": [
+                  1.66,
+                  1
+                ]
+              }
+            ],
+            "zones": {
+              "z_c7d39jb": [
+                "about"
+              ],
+              "main": [
+                "stats",
+                "details",
+                "gallery",
+                "values",
+                "jobs",
+                "videos",
+                "c_mt1mqct"
+              ],
+              "side": [
+                "people",
+                "offices",
+                "join",
+                "perks",
+                "socials"
+              ]
+            }
+          }
+        },
+        "photoOrder": [],
+        "text": {},
+        "schemaVersion": 1,
+        "values": [
+          {
+            "title": "Customer Centric",
+            "body": "We prioritize our clients and candidates in every decision we make."
+          },
+          {
+            "title": "Innovation Focused",
+            "body": "Constantly pushing the boundaries of what's possible in recruitment."
+          },
+          {
+            "title": "Better Together",
+            "body": "Diversity and collaboration are the fuels for our shared success."
+          },
+          {
+            "title": "Act with Speed",
+            "body": "We value efficient communication and rapid iterations."
+          }
+        ],
+        "hiddenTabs": [],
+        "pageBg": "default",
+        "pageBgColor": null,
+        "cardStyle": "default",
+        "pages": {
+          "jobs": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": false,
+              "perks": false,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": false,
+              "values": false,
+              "jobsApp": true,
+              "updatesApp": false
+            },
+            "styles": {},
+            "blocks": {}
+          },
+          "life": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": true,
+              "perks": true,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": true,
+              "values": true,
+              "jobsApp": false,
+              "updatesApp": false
+            },
+            "styles": {},
+            "blocks": {}
+          },
+          "updates": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": false,
+              "perks": false,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": false,
+              "values": false,
+              "jobsApp": false,
+              "updatesApp": true
+            },
+            "styles": {},
+            "blocks": {}
+          }
+        }
+      },
+      "published_at": "2026-12-11T04:34:45.086Z",
+      "published_by": "local admin"
+    },
+    {
+      "id": "188785c1-bbb0-4c48-a23c-cd30cebc2980",
+      "settings": {
+        "template": "bell",
+        "accent": "#055E54",
+        "font": "default",
+        "corners": "default",
+        "spacing": "default",
+        "header": {
+          "style": "template",
+          "cover": null,
+          "overlay": 60,
+          "logoSize": "m",
+          "logoShape": "rounded",
+          "pattern": "none",
+          "layout": "hero",
+          "align": "left",
+          "surface": "white",
+          "textTone": "auto",
+          "coverType": "image",
+          "coverColor": null,
+          "coverColor2": null,
+          "video": null,
+          "coverHeight": 420,
+          "coverDim": 20,
+          "focal": 50,
+          "showLogo": true,
+          "logoFrame": true,
+          "showBadge": true,
+          "nameSize": "m",
+          "showTagline": true,
+          "meta": {
+            "category": true,
+            "location": true,
+            "type": true
+          },
+          "stats": {
+            "employees": true,
+            "followers": true
+          },
+          "showSocials": false,
+          "showFollow": true,
+          "showJobsButton": true,
+          "buttons": [],
+          "announce": false,
+          "announceStyle": "brand",
+          "announceLink": "",
+          "tabs": true,
+          "tabsStyle": "underline",
+          "tabsAlign": "left",
+          "tabsSticky": true
+        },
+        "sections": {
+          "about": true,
+          "stats": true,
+          "details": true,
+          "gallery": false,
+          "perks": false,
+          "jobs": false,
+          "offices": true,
+          "socials": false,
+          "people": true,
+          "join": true,
+          "videos": false,
+          "values": false,
+          "jobsApp": false,
+          "updatesApp": false
+        },
+        "blocks": {
+          "c_mt1mqct": {
+            "type": "cta",
+            "data": {
+              "heading": "We're growing!",
+              "body": "SACHA Engineering is hiring across teams this quarter. Come build with us.",
+              "button": "Explore roles",
+              "link": "#jobs"
+            }
+          }
+        },
+        "styles": {
+          "c_mt1mqct": {
+            "background": "brand",
+            "variant": "banner"
+          }
+        },
+        "layout": {
+          "bell": {
+            "rows": [
+              {
+                "id": "r_6fu9xta",
+                "cols": [
+                  "z_c7d39jb"
+                ]
+              },
+              {
+                "id": "r_main",
+                "cols": [
+                  "main",
+                  "side"
+                ],
+                "split": [
+                  50,
+                  50
+                ]
+              },
+              {
+                "id": "r_sjxusol",
+                "cols": [
+                  "z_vwbkl72",
+                  "z_ykw5dcc",
+                  "z_vl7mts2"
+                ],
+                "split": [
+                  1,
+                  1,
+                  1
+                ]
+              }
+            ],
+            "zones": {
+              "z_c7d39jb": [
+                "about"
+              ],
+              "main": [
+                "stats",
+                "details",
+                "gallery",
+                "values",
+                "jobs",
+                "videos",
+                "c_mt1mqct"
+              ],
+              "side": [
+                "people",
+                "offices",
+                "join",
+                "perks",
+                "socials"
+              ],
+              "z_vwbkl72": [],
+              "z_ykw5dcc": [],
+              "z_vl7mts2": []
+            },
+            "widths": {
+              "details": 6
+            }
+          }
+        },
+        "photoOrder": [],
+        "text": {},
+        "schemaVersion": 1,
+        "values": [
+          {
+            "title": "Customer Centric",
+            "body": "We prioritize our clients and candidates in every decision we make."
+          },
+          {
+            "title": "Innovation Focused",
+            "body": "Constantly pushing the boundaries of what's possible in recruitment."
+          },
+          {
+            "title": "Better Together",
+            "body": "Diversity and collaboration are the fuels for our shared success."
+          },
+          {
+            "title": "Act with Speed",
+            "body": "We value efficient communication and rapid iterations."
+          }
+        ],
+        "hiddenTabs": [],
+        "pageBg": "default",
+        "pageBgColor": null,
+        "cardStyle": "default",
+        "pages": {
+          "jobs": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": false,
+              "perks": false,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": false,
+              "values": false,
+              "jobsApp": true,
+              "updatesApp": false
+            },
+            "styles": {},
+            "blocks": {}
+          },
+          "life": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": true,
+              "perks": true,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": true,
+              "values": true,
+              "jobsApp": false,
+              "updatesApp": false
+            },
+            "styles": {},
+            "blocks": {}
+          },
+          "updates": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": false,
+              "perks": false,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": false,
+              "values": false,
+              "jobsApp": false,
+              "updatesApp": true
+            },
+            "styles": {},
+            "blocks": {}
+          }
+        }
+      },
+      "published_at": "2026-12-11T04:28:52.725Z",
+      "published_by": "local admin"
+    },
+    {
+      "id": "fff2a1be-1f31-44c2-9d11-00fc085d98a0",
+      "settings": {
+        "template": "bell",
+        "accent": "#055E54",
+        "font": "default",
+        "corners": "default",
+        "spacing": "default",
+        "header": {
+          "style": "template",
+          "cover": null,
+          "overlay": 60,
+          "logoSize": "m",
+          "logoShape": "rounded",
+          "pattern": "none",
+          "layout": "hero",
+          "align": "left",
+          "surface": "white",
+          "textTone": "auto",
+          "coverType": "image",
+          "coverColor": null,
+          "coverColor2": null,
+          "video": null,
+          "coverHeight": 420,
+          "coverDim": 20,
+          "focal": 50,
+          "showLogo": true,
+          "logoFrame": true,
+          "showBadge": true,
+          "nameSize": "m",
+          "showTagline": true,
+          "meta": {
+            "category": true,
+            "location": true,
+            "type": true
+          },
+          "stats": {
+            "employees": true,
+            "followers": true
+          },
+          "showSocials": false,
+          "showFollow": true,
+          "showJobsButton": true,
+          "buttons": [],
+          "announce": false,
+          "announceStyle": "brand",
+          "announceLink": "",
+          "tabs": true,
+          "tabsStyle": "underline",
+          "tabsAlign": "left",
+          "tabsSticky": true
+        },
+        "sections": {
+          "about": true,
+          "stats": true,
+          "details": true,
+          "gallery": false,
+          "perks": false,
+          "jobs": false,
+          "offices": true,
+          "socials": false,
+          "people": true,
+          "join": true,
+          "videos": false,
+          "values": false,
+          "jobsApp": false,
+          "updatesApp": false
+        },
+        "blocks": {
+          "c_mt1mqct": {
+            "type": "cta",
+            "data": {
+              "heading": "We're growing!",
+              "body": "SACHA Engineering is hiring across teams this quarter. Come build with us.",
+              "button": "Explore roles",
+              "link": "#jobs"
+            }
+          }
+        },
+        "styles": {
+          "c_mt1mqct": {
+            "background": "brand",
+            "variant": "banner"
+          }
+        },
+        "layout": {
+          "bell": {
+            "zones": {
+              "main": [
+                "about",
+                "stats",
+                "details",
+                "gallery",
+                "values",
+                "jobs",
+                "videos",
+                "c_mt1mqct"
+              ],
+              "side": [
+                "people",
+                "offices",
+                "join",
+                "perks",
+                "socials"
+              ]
+            }
+          }
+        },
+        "photoOrder": [],
+        "text": {},
+        "schemaVersion": 1,
+        "values": [
+          {
+            "title": "Customer Centric",
+            "body": "We prioritize our clients and candidates in every decision we make."
+          },
+          {
+            "title": "Innovation Focused",
+            "body": "Constantly pushing the boundaries of what's possible in recruitment."
+          },
+          {
+            "title": "Better Together",
+            "body": "Diversity and collaboration are the fuels for our shared success."
+          },
+          {
+            "title": "Act with Speed",
+            "body": "We value efficient communication and rapid iterations."
+          }
+        ],
+        "hiddenTabs": [],
+        "pageBg": "default",
+        "pageBgColor": null,
+        "cardStyle": "default",
+        "pages": {
+          "jobs": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": false,
+              "perks": false,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": false,
+              "values": false,
+              "jobsApp": true,
+              "updatesApp": false
+            },
+            "styles": {},
+            "blocks": {}
+          },
+          "life": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": true,
+              "perks": true,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": true,
+              "values": true,
+              "jobsApp": false,
+              "updatesApp": false
+            },
+            "styles": {},
+            "blocks": {}
+          },
+          "updates": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": false,
+              "perks": false,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": false,
+              "values": false,
+              "jobsApp": false,
+              "updatesApp": true
+            },
+            "styles": {},
+            "blocks": {}
+          }
+        }
+      },
+      "published_at": "2026-12-10T08:57:42.561Z",
+      "published_by": "local admin"
+    },
+    {
+      "id": "50939367-1910-4303-a4f4-98d3989b5973",
+      "settings": {
+        "template": "bell",
+        "accent": "#7C3AED",
+        "font": "default",
+        "corners": "default",
+        "spacing": "default",
+        "header": {
+          "style": "template",
+          "cover": "http://localhost:4010/uploads/sacha/b282a6b3-ab50-4879-849e-e542173b21b8.jpg",
+          "overlay": 60,
+          "logoSize": "m",
+          "logoShape": "rounded",
+          "pattern": "none",
+          "layout": "hero",
+          "align": "left",
+          "surface": "white",
+          "textTone": "auto",
+          "coverType": "image",
+          "coverColor": null,
+          "coverColor2": null,
+          "video": null,
+          "coverHeight": 420,
+          "coverDim": 20,
+          "focal": 50,
+          "showLogo": true,
+          "logoFrame": true,
+          "showBadge": true,
+          "nameSize": "m",
+          "showTagline": true,
+          "meta": {
+            "category": true,
+            "location": true,
+            "type": true
+          },
+          "stats": {
+            "employees": true,
+            "followers": true
+          },
+          "showSocials": false,
+          "showFollow": true,
+          "showJobsButton": true,
+          "buttons": [
+            {
+              "id": "b1",
+              "label": "Evil",
+              "url": "javascript:alert(1)",
+              "style": "outline"
+            },
+            {
+              "id": "b2",
+              "label": "Good",
+              "url": "https://example.com",
+              "style": "solid"
+            }
+          ],
+          "announce": false,
+          "announceStyle": "brand",
+          "announceLink": "",
+          "tabs": true,
+          "tabsStyle": "underline",
+          "tabsAlign": "left",
+          "tabsSticky": true
+        },
+        "sections": {
+          "about": true,
+          "stats": true,
+          "details": true,
+          "gallery": false,
+          "perks": false,
+          "jobs": false,
+          "offices": true,
+          "socials": false,
+          "people": true,
+          "join": true,
+          "videos": false,
+          "values": false,
+          "jobsApp": false,
+          "updatesApp": false
+        },
+        "blocks": {
+          "c_mt1mqct": {
+            "type": "cta",
+            "data": {
+              "heading": "We're growing!",
+              "body": "SACHA Engineering is hiring across teams this quarter. Come build with us.",
+              "button": "Explore roles",
+              "link": "#jobs"
+            }
+          }
+        },
+        "styles": {
+          "c_mt1mqct": {
+            "background": "brand",
+            "variant": "banner"
+          }
+        },
+        "layout": {
+          "bell": {
+            "zones": {
+              "main": [
+                "about",
+                "stats",
+                "details",
+                "gallery",
+                "values",
+                "jobs",
+                "videos",
+                "c_mt1mqct"
+              ],
+              "side": [
+                "people",
+                "offices",
+                "join",
+                "perks",
+                "socials"
+              ]
+            }
+          }
+        },
+        "photoOrder": [],
+        "text": {},
+        "schemaVersion": 1,
+        "values": [
+          {
+            "title": "Customer Centric",
+            "body": "We prioritize our clients and candidates in every decision we make."
+          },
+          {
+            "title": "Innovation Focused",
+            "body": "Constantly pushing the boundaries of what's possible in recruitment."
+          },
+          {
+            "title": "Better Together",
+            "body": "Diversity and collaboration are the fuels for our shared success."
+          },
+          {
+            "title": "Act with Speed",
+            "body": "We value efficient communication and rapid iterations."
+          }
+        ],
+        "hiddenTabs": [],
+        "pageBg": "default",
+        "pageBgColor": null,
+        "cardStyle": "default",
+        "pages": {
+          "jobs": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": false,
+              "perks": false,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": false,
+              "values": false,
+              "jobsApp": true,
+              "updatesApp": false
+            },
+            "styles": {},
+            "blocks": {}
+          },
+          "life": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": true,
+              "perks": true,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": true,
+              "values": true,
+              "jobsApp": false,
+              "updatesApp": false
+            },
+            "styles": {},
+            "blocks": {}
+          },
+          "updates": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": false,
+              "perks": false,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": false,
+              "values": false,
+              "jobsApp": false,
+              "updatesApp": true
+            },
+            "styles": {},
+            "blocks": {}
+          }
+        }
+      },
+      "published_at": "2026-12-10T08:57:14.947Z",
+      "published_by": "local admin"
+    },
+    {
+      "id": "6f862e49-95cc-4f92-9478-4251338215e6",
+      "settings": {
+        "template": "bell",
+        "accent": "#055E54",
+        "font": "default",
+        "corners": "default",
+        "spacing": "default",
+        "header": {
+          "style": "template",
+          "cover": null,
+          "overlay": 60,
+          "logoSize": "m",
+          "logoShape": "rounded",
+          "pattern": "none",
+          "layout": "hero",
+          "align": "left",
+          "surface": "white",
+          "textTone": "auto",
+          "coverType": "image",
+          "coverColor": null,
+          "coverColor2": null,
+          "video": null,
+          "coverHeight": 420,
+          "coverDim": 20,
+          "focal": 50,
+          "showLogo": true,
+          "logoFrame": true,
+          "showBadge": true,
+          "nameSize": "m",
+          "showTagline": true,
+          "meta": {
+            "category": true,
+            "location": true,
+            "type": true
+          },
+          "stats": {
+            "employees": true,
+            "followers": true
+          },
+          "showSocials": false,
+          "showFollow": true,
+          "showJobsButton": true,
+          "buttons": [],
+          "announce": false,
+          "announceStyle": "brand",
+          "announceLink": "",
+          "tabs": true,
+          "tabsStyle": "underline",
+          "tabsAlign": "left",
+          "tabsSticky": true
+        },
+        "sections": {
+          "about": true,
+          "stats": true,
+          "details": true,
+          "gallery": false,
+          "perks": false,
+          "jobs": false,
+          "offices": true,
+          "socials": false,
+          "people": true,
+          "join": true,
+          "videos": false,
+          "values": false,
+          "jobsApp": false,
+          "updatesApp": false
+        },
+        "blocks": {
+          "c_mt1mqct": {
+            "type": "cta",
+            "data": {
+              "heading": "We're growing!",
+              "body": "SACHA Engineering is hiring across teams this quarter. Come build with us.",
+              "button": "Explore roles",
+              "link": "#jobs"
+            }
+          }
+        },
+        "styles": {
+          "c_mt1mqct": {
+            "background": "brand",
+            "variant": "banner"
+          }
+        },
+        "layout": {
+          "bell": {
+            "zones": {
+              "main": [
+                "about",
+                "stats",
+                "details",
+                "gallery",
+                "values",
+                "jobs",
+                "videos",
+                "c_mt1mqct"
+              ],
+              "side": [
+                "people",
+                "offices",
+                "join",
+                "perks",
+                "socials"
+              ]
+            }
+          }
+        },
+        "photoOrder": [],
+        "text": {},
+        "schemaVersion": 1,
+        "values": [
+          {
+            "title": "Customer Centric",
+            "body": "We prioritize our clients and candidates in every decision we make."
+          },
+          {
+            "title": "Innovation Focused",
+            "body": "Constantly pushing the boundaries of what's possible in recruitment."
+          },
+          {
+            "title": "Better Together",
+            "body": "Diversity and collaboration are the fuels for our shared success."
+          },
+          {
+            "title": "Act with Speed",
+            "body": "We value efficient communication and rapid iterations."
+          }
+        ],
+        "hiddenTabs": [],
+        "pageBg": "default",
+        "pageBgColor": null,
+        "cardStyle": "default",
+        "pages": {
+          "jobs": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": false,
+              "perks": false,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": false,
+              "values": false,
+              "jobsApp": true,
+              "updatesApp": false
+            },
+            "styles": {},
+            "blocks": {}
+          },
+          "life": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": true,
+              "perks": true,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": true,
+              "values": true,
+              "jobsApp": false,
+              "updatesApp": false
+            },
+            "styles": {},
+            "blocks": {}
+          },
+          "updates": {
+            "sections": {
+              "about": false,
+              "stats": false,
+              "details": false,
+              "gallery": false,
+              "perks": false,
+              "jobs": false,
+              "offices": false,
+              "socials": false,
+              "people": false,
+              "join": false,
+              "videos": false,
+              "values": false,
+              "jobsApp": false,
+              "updatesApp": true
+            },
+            "styles": {},
+            "blocks": {}
+          }
+        }
+      },
+      "published_at": "2026-12-10T08:48:08.056Z",
+      "published_by": "local admin"
+    }
+  ]
+}
